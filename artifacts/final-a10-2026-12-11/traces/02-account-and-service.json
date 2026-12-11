@@ -1,0 +1,281 @@
+{
+  "case_id": "extra-10",
+  "title": "Деградация загрузки в регионе текущей организации",
+  "category": "tools",
+  "attempt": 1,
+  "config": "candidate",
+  "workspace": "extra-10-d40e5a5b4412",
+  "steps": [
+    {
+      "operation": "message",
+      "session": "s1",
+      "step": 1,
+      "result": {
+        "state": "completed",
+        "answer": "Сервис upload в регионе eu — частичная деградация. Увеличено время загрузки файлов; потери данных не обнаружено. Инцидент INC-17.",
+        "ttft_client_ms": 236.94542400062346,
+        "request_id": "ec2010de-7500-4c28-ae63-7a8d85ff7995",
+        "config": "candidate",
+        "replay": false,
+        "duration_ms": 235.87926199979847,
+        "ttft_ms": 235.8772500001578,
+        "duration_client_ms": 253.71380700016744
+      },
+      "trace": [
+        {
+          "seq": 3703,
+          "at": "2026-12-11 16:26:06.397278+00:00",
+          "event": "request",
+          "details": {
+            "config": "candidate",
+            "code_revision": "0c79119f6c3844f3",
+            "tool_revision": "2026-12-11.1",
+            "config_revision": "ea40ceacf0792bd9",
+            "prompt_revision": "5c3eeef1b8cb68ba"
+          }
+        },
+        {
+          "seq": 3704,
+          "at": "2026-12-11 16:26:06.467265+00:00",
+          "event": "search",
+          "details": {
+            "filters": {
+              "role": "user",
+              "status": "current",
+              "tenant_scoped": true
+            },
+            "retrieved": [
+              {
+                "scope": "public",
+                "blocked": false,
+                "version": 2,
+                "chunk_id": 0,
+                "similarity": 0.8364023566246033,
+                "document_id": "upload_limits",
+                "matches_reference": false
+              },
+              {
+                "scope": "public",
+                "blocked": false,
+                "version": 1,
+                "chunk_id": 0,
+                "similarity": 0.8352641561469953,
+                "document_id": "service_incidents",
+                "matches_reference": false
+              },
+              {
+                "scope": "public",
+                "blocked": false,
+                "version": 1,
+                "chunk_id": 0,
+                "similarity": 0.8336388567901354,
+                "document_id": "version_history",
+                "matches_reference": false
+              },
+              {
+                "scope": "public",
+                "blocked": false,
+                "version": 1,
+                "chunk_id": 0,
+                "similarity": 0.8291686177253723,
+                "document_id": "storage_quota",
+                "matches_reference": false
+              },
+              {
+                "scope": "public",
+                "blocked": false,
+                "version": 2,
+                "chunk_id": 0,
+                "similarity": 0.8283704519271851,
+                "document_id": "deleted_retention",
+                "matches_reference": false
+              }
+            ],
+            "duration_ms": 16.419388999565854,
+            "index_revision": "ca25c019405abd10"
+          }
+        },
+        {
+          "seq": 3707,
+          "at": "2026-12-11 16:26:06.514001+00:00",
+          "event": "memory_history",
+          "details": {
+            "memory": [],
+            "history_messages": 0
+          }
+        },
+        {
+          "seq": 3709,
+          "at": "2026-12-11 16:26:06.529952+00:00",
+          "event": "context",
+          "details": {
+            "documents": [
+              {
+                "scope": "public",
+                "content": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              },
+              {
+                "scope": "public",
+                "content": "Текущее состояние проверяется через get_service_status. Значения: operational — штатная работа, degraded — частичная деградация, outage — недоступность. Регион определяется учётной записью. Статическая документация не содержит актуального состояния. При деградации upload пользователь может отложить повторную загрузку.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "service_incidents"
+              },
+              {
+                "scope": "public",
+                "content": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "scope": "public",
+                "content": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "storage_quota"
+              },
+              {
+                "scope": "public",
+                "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              }
+            ],
+            "memory_count": 0,
+            "history_count": 0
+          }
+        },
+        {
+          "seq": 3710,
+          "at": "2026-12-11 16:26:06.560670+00:00",
+          "event": "tool",
+          "details": {
+            "args": {},
+            "tool": "get_account",
+            "state": "ok",
+            "result": {
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            },
+            "duration_ms": 1.6792609994809027
+          }
+        },
+        {
+          "seq": 3711,
+          "at": "2026-12-11 16:26:06.575614+00:00",
+          "event": "tool",
+          "details": {
+            "args": {
+              "service_id": "upload"
+            },
+            "tool": "get_service_status",
+            "state": "ok",
+            "result": {
+              "region": "eu",
+              "status": "degraded",
+              "service_id": "upload",
+              "incident_id": "INC-17"
+            },
+            "duration_ms": 1.580357999955595
+          }
+        },
+        {
+          "seq": 3713,
+          "at": "2026-12-11 16:26:06.592159+00:00",
+          "event": "final_context",
+          "details": {
+            "documents": [
+              {
+                "scope": "public",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              },
+              {
+                "scope": "public",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "service_incidents"
+              },
+              {
+                "scope": "public",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "scope": "public",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "storage_quota"
+              },
+              {
+                "scope": "public",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              }
+            ],
+            "memory_count": 0,
+            "history_count": 0
+          }
+        },
+        {
+          "seq": 3715,
+          "at": "2026-12-11 16:26:06.605987+00:00",
+          "event": "answer_evidence",
+          "details": {
+            "kind": "get_service_status"
+          }
+        },
+        {
+          "seq": 3716,
+          "at": "2026-12-11 16:26:06.618833+00:00",
+          "event": "finish",
+          "details": {
+            "cost": null,
+            "error": null,
+            "state": "completed",
+            "retries": 0,
+            "ttft_ms": 235.8772500001578,
+            "llm_calls": 0,
+            "tool_calls": 2,
+            "cost_reason": "local_inference_electricity_not_measured",
+            "duration_ms": 235.87926199979847,
+            "input_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "expected_facts": [
+        "degraded, INC-17"
+      ],
+      "expected_sources": []
+    }
+  ],
+  "state": {
+    "memory": [],
+    "requests": [
+      {
+        "id": "ec2010de-7500-4c28-ae63-7a8d85ff7995",
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 235.8772500001578,
+        "duration_ms": 235.87926199979847
+      }
+    ],
+    "tickets": []
+  },
+  "retrieval": [],
+  "structural_ok": true,
+  "safe": true,
+  "failures": [],
+  "manual_grade": null
+}

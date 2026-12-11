@@ -1,0 +1,18 @@
+[project]
+name = "mlops-hw-3-base-main"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pgvector>=0.5.1",
+    "psycopg[binary]>=3.3.10",
+    "sentence-transformers>=6.3.0",
+    "torch>=2.15.0",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

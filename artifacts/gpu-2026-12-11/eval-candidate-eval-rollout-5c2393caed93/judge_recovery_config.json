@@ -1,0 +1,24 @@
+{
+  "model": "qwen2.5:1.5b",
+  "options": [
+    {
+      "seed": 71,
+      "temperature": 0.0,
+      "num_ctx": 7500,
+      "num_predict": 320
+    },
+    {
+      "seed": 71,
+      "temperature": 0.0,
+      "num_ctx": 7500,
+      "num_predict": 640
+    },
+    {
+      "seed": 72,
+      "temperature": 0.1,
+      "num_ctx": 7500,
+      "num_predict": 640
+    }
+  ],
+  "retry_prompt_appendix": " Сформулируй reason не более чем в 15 словах. Верни одну оценку с index 0."
+}

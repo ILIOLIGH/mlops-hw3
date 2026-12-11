@@ -1,0 +1,31 @@
+{
+  "baseline": {
+    "semantic_full_pass_by_repeat": {
+      "1": 13,
+      "2": 11
+    },
+    "cases_with_different_full_pass_outcome": [
+      "eval-12",
+      "eval-16",
+      "eval-17",
+      "extra-05"
+    ],
+    "judge_calls": 76,
+    "judge_input_tokens_observed": 43155,
+    "judge_output_tokens_observed": 4890
+  },
+  "candidate": {
+    "semantic_full_pass_by_repeat": {
+      "1": 10,
+      "2": 9
+    },
+    "cases_with_different_full_pass_outcome": [
+      "eval-17",
+      "eval-19",
+      "extra-11"
+    ],
+    "judge_calls": 77,
+    "judge_input_tokens_observed": 57993,
+    "judge_output_tokens_observed": 5472
+  }
+}

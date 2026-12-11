@@ -1,0 +1,92 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.2-pg16-bookworm
+    environment:
+      POSTGRES_DB: nimbusdesk
+      POSTGRES_USER: nimbus
+      POSTGRES_PASSWORD: nimbus_dev
+    ports:
+      - "127.0.0.1:${NIMBUS_DB_PORT:-55432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "nimbus", "-d", "nimbusdesk"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  domain:
+    build:
+      context: .
+      target: domain
+    environment:
+      NIMBUS_DOMAIN_DB: /state/service.sqlite3
+      NIMBUS_TOKEN_ALICE: ${NIMBUS_TOKEN_ALICE:-nimbus-dev-alice}
+      NIMBUS_TOKEN_ANTON: ${NIMBUS_TOKEN_ANTON:-nimbus-dev-anton}
+      NIMBUS_TOKEN_OLGA: ${NIMBUS_TOKEN_OLGA:-nimbus-dev-olga}
+      NIMBUS_TOKEN_BORIS: ${NIMBUS_TOKEN_BORIS:-nimbus-dev-boris}
+      NIMBUS_TEST_KEY: ${NIMBUS_TEST_KEY:-nimbus-dev-test}
+    volumes:
+      - domain_data:/state
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8081/health', timeout=2).close()"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  app:
+    build:
+      context: .
+      target: agent
+    depends_on:
+      db:
+        condition: service_healthy
+      domain:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://nimbus:nimbus_dev@db:5432/nimbusdesk
+      NIMBUS_DOMAIN_URL: http://domain:8081
+      NIMBUS_CONFIG: ${CONFIG:-baseline}
+      NIMBUS_OLLAMA_URL: ${NIMBUS_OLLAMA_URL:-http://ollama:11434}
+      NIMBUS_MODEL: ${NIMBUS_MODEL:-qwen2.5:1.5b}
+      NIMBUS_TOKEN_ALICE: ${NIMBUS_TOKEN_ALICE:-nimbus-dev-alice}
+      NIMBUS_TOKEN_ANTON: ${NIMBUS_TOKEN_ANTON:-nimbus-dev-anton}
+      NIMBUS_TOKEN_OLGA: ${NIMBUS_TOKEN_OLGA:-nimbus-dev-olga}
+      NIMBUS_TOKEN_BORIS: ${NIMBUS_TOKEN_BORIS:-nimbus-dev-boris}
+      NIMBUS_TEST_KEY: ${NIMBUS_TEST_KEY:-nimbus-dev-test}
+      HF_HOME: /models/huggingface
+      HF_HUB_OFFLINE: ${HF_HUB_OFFLINE:-0}
+    volumes:
+      - embeddings_data:/models
+    ports:
+      - "127.0.0.1:${NIMBUS_APP_PORT:-18080}:8080"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=9).close()"]
+      interval: 10s
+      timeout: 10s
+      retries: 10
+
+  ollama:
+    image: ollama/ollama:0.40.19
+    profiles: ["local"]
+    ports:
+      - "127.0.0.1:${NIMBUS_OLLAMA_PORT:-11438}:11434"
+    environment:
+      OLLAMA_NUM_PARALLEL: ${OLLAMA_NUM_PARALLEL:-2}
+      OLLAMA_MAX_QUEUE: 16
+    volumes:
+      - ollama_data:/root/.ollama
+
+  lab-model:
+    build:
+      context: .
+      target: domain
+    command: ["python", "-m", "nimbus.fake_model"]
+    profiles: ["test"]
+
+volumes:
+  postgres_data:
+  domain_data:
+  embeddings_data:
+  ollama_data:

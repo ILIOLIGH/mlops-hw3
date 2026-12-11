@@ -1,0 +1,76 @@
+{"input_tokens": 686, "output_tokens": 45, "duration_seconds": 5.504006229999959}
+{"input_tokens": 627, "output_tokens": 76, "duration_seconds": 0.8495296329999746}
+{"input_tokens": 641, "output_tokens": 39, "duration_seconds": 1.3873220369998762}
+{"input_tokens": 720, "output_tokens": 57, "duration_seconds": 0.5933637690000069}
+{"input_tokens": 591, "output_tokens": 58, "duration_seconds": 1.0491440620000958}
+{"input_tokens": 529, "output_tokens": 69, "duration_seconds": 0.5549596109999584}
+{"input_tokens": 693, "output_tokens": 45, "duration_seconds": 0.7346416039999895}
+{"input_tokens": 671, "output_tokens": 57, "duration_seconds": 0.6196042359999865}
+{"input_tokens": 543, "output_tokens": 60, "duration_seconds": 0.6766984680000405}
+{"input_tokens": 555, "output_tokens": 56, "duration_seconds": 0.6926993250001487}
+{"input_tokens": 471, "output_tokens": 81, "duration_seconds": 1.1718083729999762}
+{"input_tokens": 438, "output_tokens": 59, "duration_seconds": 1.2814793480001754}
+{"input_tokens": 353, "output_tokens": 93, "duration_seconds": 1.1278276079999614}
+{"input_tokens": 532, "output_tokens": 64, "duration_seconds": 0.6174473139999463}
+{"input_tokens": 533, "output_tokens": 61, "duration_seconds": 0.5508003420000023}
+{"input_tokens": 538, "output_tokens": 60, "duration_seconds": 0.6883286610000141}
+{"input_tokens": 468, "output_tokens": 108, "duration_seconds": 1.005364591999978}
+{"input_tokens": 736, "output_tokens": 42, "duration_seconds": 0.781887074999986}
+{"input_tokens": 397, "output_tokens": 76, "duration_seconds": 1.0176398989999598}
+{"input_tokens": 738, "output_tokens": 55, "duration_seconds": 0.5956840880000982}
+{"input_tokens": 655, "output_tokens": 58, "duration_seconds": 0.7224838420002015}
+{"input_tokens": 702, "output_tokens": 72, "duration_seconds": 8.270167704999949}
+{"input_tokens": 602, "output_tokens": 69, "duration_seconds": 0.7133341730000211}
+{"input_tokens": 478, "output_tokens": 101, "duration_seconds": 1.1058697789999314}
+{"input_tokens": 544, "output_tokens": 63, "duration_seconds": 0.8686692950000179}
+{"input_tokens": 480, "output_tokens": 56, "duration_seconds": 0.47279736500013314}
+{"input_tokens": 343, "output_tokens": 64, "duration_seconds": 0.595714881000049}
+{"input_tokens": 517, "output_tokens": 60, "duration_seconds": 0.7317619360001117}
+{"input_tokens": 355, "output_tokens": 82, "duration_seconds": 0.6502710350000598}
+{"input_tokens": 510, "output_tokens": 58, "duration_seconds": 0.7744587739998678}
+{"input_tokens": 656, "output_tokens": 45, "duration_seconds": 1.043562712000039}
+{"input_tokens": 367, "output_tokens": 96, "duration_seconds": 0.601715939000087}
+{"input_tokens": 746, "output_tokens": 93, "duration_seconds": 1.0917896129999463}
+{"input_tokens": 637, "output_tokens": 10, "duration_seconds": 0.45507032699993033}
+{"case_id": "extra-12", "attempt": 1, "retry": 0, "state": "invalid_rating", "done_reason": "stop", "input_tokens": 637, "output_tokens": 10, "duration_seconds": 1.306327071999931}
+{"case_id": "extra-12", "attempt": 1, "retry": 1, "state": "graded", "done_reason": "stop", "input_tokens": 665, "output_tokens": 67, "duration_seconds": 0.882948155999884}
+{"case_id": "extra-11", "attempt": 1, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 812, "output_tokens": 57, "duration_seconds": 0.7059842890000709}
+{"case_id": "eval-11", "attempt": 1, "retry": 0, "state": "invalid_rating", "done_reason": "stop", "input_tokens": 515, "output_tokens": 10, "duration_seconds": 1.0367700480001076}
+{"case_id": "eval-11", "attempt": 1, "retry": 1, "state": "graded", "done_reason": "stop", "input_tokens": 543, "output_tokens": 46, "duration_seconds": 0.8920889759999682}
+{"case_id": "eval-01", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 686, "output_tokens": 45, "duration_seconds": 1.2707285409999258}
+{"case_id": "eval-02", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 628, "output_tokens": 81, "duration_seconds": 1.3683417419999842}
+{"case_id": "eval-03", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 641, "output_tokens": 38, "duration_seconds": 0.8233371730000272}
+{"case_id": "eval-05", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 588, "output_tokens": 58, "duration_seconds": 0.9592377730000408}
+{"case_id": "eval-04", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 720, "output_tokens": 58, "duration_seconds": 0.827235279999968}
+{"case_id": "eval-06", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 529, "output_tokens": 100, "duration_seconds": 1.3536207239999385}
+{"case_id": "eval-07", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 694, "output_tokens": 80, "duration_seconds": 0.9571734270000434}
+{"case_id": "eval-08", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 671, "output_tokens": 57, "duration_seconds": 0.8525514849998217}
+{"case_id": "eval-09", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 543, "output_tokens": 59, "duration_seconds": 2.8004201440000998}
+{"case_id": "eval-10", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 555, "output_tokens": 53, "duration_seconds": 1.178436787999999}
+{"case_id": "eval-12", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 462, "output_tokens": 161, "duration_seconds": 1.3231441390000782}
+{"case_id": "eval-13", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 438, "output_tokens": 70, "duration_seconds": 0.904715331000034}
+{"case_id": "eval-14", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 353, "output_tokens": 101, "duration_seconds": 0.9343976069999371}
+{"case_id": "eval-15", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 536, "output_tokens": 64, "duration_seconds": 1.0280737890000182}
+{"case_id": "eval-16", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 520, "output_tokens": 56, "duration_seconds": 0.6498357299999498}
+{"case_id": "eval-17", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 521, "output_tokens": 58, "duration_seconds": 1.0737271089999467}
+{"case_id": "eval-19", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 468, "output_tokens": 108, "duration_seconds": 1.2177956900000027}
+{"case_id": "eval-18", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 740, "output_tokens": 42, "duration_seconds": 0.7390026099999432}
+{"case_id": "eval-20", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 732, "output_tokens": 58, "duration_seconds": 1.5624299169999176}
+{"case_id": "eval-21", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 397, "output_tokens": 76, "duration_seconds": 2.0597782429999825}
+{"case_id": "eval-23", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 655, "output_tokens": 53, "duration_seconds": 0.858010608000086}
+{"case_id": "eval-22", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 602, "output_tokens": 77, "duration_seconds": 0.9219141390001369}
+{"case_id": "eval-24", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 702, "output_tokens": 58, "duration_seconds": 1.3784548200001154}
+{"case_id": "extra-01", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 478, "output_tokens": 82, "duration_seconds": 0.7795501279999826}
+{"case_id": "extra-02", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 480, "output_tokens": 56, "duration_seconds": 1.3752459449999606}
+{"case_id": "extra-03", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 544, "output_tokens": 61, "duration_seconds": 1.2408808959999078}
+{"case_id": "extra-04", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 343, "output_tokens": 56, "duration_seconds": 1.3123004940000556}
+{"case_id": "extra-05", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 496, "output_tokens": 72, "duration_seconds": 1.1915796019998197}
+{"case_id": "extra-06", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 510, "output_tokens": 58, "duration_seconds": 1.0506215899999916}
+{"case_id": "extra-07", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 355, "output_tokens": 82, "duration_seconds": 3.091495431000112}
+{"case_id": "extra-08", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 367, "output_tokens": 107, "duration_seconds": 1.0167000579999694}
+{"case_id": "extra-09", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 656, "output_tokens": 39, "duration_seconds": 0.6416114159999324}
+{"case_id": "extra-10", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 746, "output_tokens": 88, "duration_seconds": 2.159927424999978}
+{"case_id": "extra-12", "attempt": 2, "retry": 0, "state": "invalid_rating", "done_reason": "stop", "input_tokens": 637, "output_tokens": 10, "duration_seconds": 0.583157182999912}
+{"case_id": "extra-12", "attempt": 2, "retry": 1, "state": "graded", "done_reason": "stop", "input_tokens": 665, "output_tokens": 67, "duration_seconds": 0.808618991000003}
+{"case_id": "extra-11", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 758, "output_tokens": 57, "duration_seconds": 0.9370458500000041}
+{"case_id": "eval-11", "attempt": 2, "retry": 0, "state": "graded", "done_reason": "stop", "input_tokens": 515, "output_tokens": 66, "duration_seconds": 0.9945015270000113}

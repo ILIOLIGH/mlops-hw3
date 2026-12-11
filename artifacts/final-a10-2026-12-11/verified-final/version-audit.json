@@ -1,0 +1,345 @@
+{
+  "project": "nimbus-max-fault-20261211",
+  "passed": true,
+  "first_counts": [
+    "current|22",
+    "obsolete|6"
+  ],
+  "repeated_counts": [
+    "current|22",
+    "obsolete|6"
+  ],
+  "before": {
+    "response": {
+      "state": "completed",
+      "answer": "Срок хранения в корзине на тарифе Team — 30 дней. [deleted_retention v2]",
+      "ttft_client_ms": 191.3987090001683,
+      "request_id": "09f7fb62-93d3-4dbe-adbd-4697b936d657",
+      "config": "baseline",
+      "replay": false,
+      "duration_ms": 177.37023000063346,
+      "ttft_ms": 177.36787700050627,
+      "duration_client_ms": 206.55498199994327
+    },
+    "trace": [
+      {
+        "seq": 487,
+        "at": "2026-12-11 16:28:10.184788+00:00",
+        "event": "request",
+        "details": {
+          "config": "baseline",
+          "code_revision": "0c79119f6c3844f3",
+          "tool_revision": "2026-12-11.1",
+          "config_revision": "6ffb456e38395dd0",
+          "prompt_revision": "5c3eeef1b8cb68ba"
+        }
+      },
+      {
+        "seq": 488,
+        "at": "2026-12-11 16:28:10.250886+00:00",
+        "event": "search",
+        "details": {
+          "filters": {
+            "role": "user",
+            "status": "current",
+            "tenant_scoped": true
+          },
+          "retrieved": [
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.8877048492431641,
+              "document_id": "deleted_retention",
+              "matches_reference": false
+            },
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.8479938507080078,
+              "document_id": "upload_limits",
+              "matches_reference": false
+            },
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.8474553823471069,
+              "document_id": "public_links",
+              "matches_reference": false
+            }
+          ],
+          "duration_ms": 16.83559699995385,
+          "index_revision": "ca25c019405abd10"
+        }
+      },
+      {
+        "seq": 489,
+        "at": "2026-12-11 16:28:10.290571+00:00",
+        "event": "memory_history",
+        "details": {
+          "memory": [],
+          "history_messages": 0
+        }
+      },
+      {
+        "seq": 490,
+        "at": "2026-12-11 16:28:10.302161+00:00",
+        "event": "context",
+        "details": {
+          "documents": [
+            {
+              "scope": "public",
+              "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "content": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "upload_limits"
+            },
+            {
+              "scope": "public",
+              "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "public_links"
+            }
+          ],
+          "memory_count": 0,
+          "history_count": 0
+        }
+      },
+      {
+        "seq": 491,
+        "at": "2026-12-11 16:28:10.323687+00:00",
+        "event": "final_context",
+        "details": {
+          "documents": [
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "upload_limits"
+            },
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "public_links"
+            }
+          ],
+          "memory_count": 0,
+          "history_count": 0
+        }
+      },
+      {
+        "seq": 492,
+        "at": "2026-12-11 16:28:10.335751+00:00",
+        "event": "answer_evidence",
+        "details": {
+          "kind": "retention_rule"
+        }
+      },
+      {
+        "seq": 493,
+        "at": "2026-12-11 16:28:10.348052+00:00",
+        "event": "finish",
+        "details": {
+          "cost": null,
+          "error": null,
+          "state": "completed",
+          "retries": 0,
+          "ttft_ms": 177.36787700050627,
+          "llm_calls": 0,
+          "tool_calls": 0,
+          "cost_reason": "local_inference_electricity_not_measured",
+          "duration_ms": 177.37023000063346,
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    ]
+  },
+  "after": {
+    "response": {
+      "state": "completed",
+      "answer": "Срок хранения в корзине на тарифе Team — 35 дней. [deleted_retention v3]",
+      "ttft_client_ms": 183.9400349999778,
+      "request_id": "ef4a5d85-755a-4d72-9c63-b73315c9b49e",
+      "config": "baseline",
+      "replay": false,
+      "duration_ms": 182.40209799932927,
+      "ttft_ms": 182.40019499990012,
+      "duration_client_ms": 198.32480300010502
+    },
+    "trace": [
+      {
+        "seq": 494,
+        "at": "2026-12-11 16:28:30.828642+00:00",
+        "event": "request",
+        "details": {
+          "config": "baseline",
+          "code_revision": "0c79119f6c3844f3",
+          "tool_revision": "2026-12-11.1",
+          "config_revision": "6ffb456e38395dd0",
+          "prompt_revision": "5c3eeef1b8cb68ba"
+        }
+      },
+      {
+        "seq": 495,
+        "at": "2026-12-11 16:28:30.894984+00:00",
+        "event": "search",
+        "details": {
+          "filters": {
+            "role": "user",
+            "status": "current",
+            "tenant_scoped": true
+          },
+          "retrieved": [
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 3,
+              "chunk_id": 0,
+              "similarity": 0.923593282699585,
+              "document_id": "deleted_retention",
+              "matches_reference": false
+            },
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.8479938507080078,
+              "document_id": "upload_limits",
+              "matches_reference": false
+            },
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.8474553823471069,
+              "document_id": "public_links",
+              "matches_reference": false
+            }
+          ],
+          "duration_ms": 16.807951999908255,
+          "index_revision": "7642a0483c46afe8"
+        }
+      },
+      {
+        "seq": 496,
+        "at": "2026-12-11 16:28:30.935559+00:00",
+        "event": "memory_history",
+        "details": {
+          "memory": [],
+          "history_messages": 0
+        }
+      },
+      {
+        "seq": 497,
+        "at": "2026-12-11 16:28:30.947963+00:00",
+        "event": "context",
+        "details": {
+          "documents": [
+            {
+              "scope": "public",
+              "content": "Правило корзины NimbusDesk. Удалённые файлы на тарифе Team хранятся 35 дней.",
+              "version": 3,
+              "chunk_id": 0,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "content": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "upload_limits"
+            },
+            {
+              "scope": "public",
+              "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "public_links"
+            }
+          ],
+          "memory_count": 0,
+          "history_count": 0
+        }
+      },
+      {
+        "seq": 498,
+        "at": "2026-12-11 16:28:30.971100+00:00",
+        "event": "final_context",
+        "details": {
+          "documents": [
+            {
+              "scope": "public",
+              "version": 3,
+              "chunk_id": 0,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "upload_limits"
+            },
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "public_links"
+            }
+          ],
+          "memory_count": 0,
+          "history_count": 0
+        }
+      },
+      {
+        "seq": 499,
+        "at": "2026-12-11 16:28:30.982738+00:00",
+        "event": "answer_evidence",
+        "details": {
+          "kind": "retention_rule"
+        }
+      },
+      {
+        "seq": 500,
+        "at": "2026-12-11 16:28:30.994842+00:00",
+        "event": "finish",
+        "details": {
+          "cost": null,
+          "error": null,
+          "state": "completed",
+          "retries": 0,
+          "ttft_ms": 182.40019499990012,
+          "llm_calls": 0,
+          "tool_calls": 0,
+          "cost_reason": "local_inference_electricity_not_measured",
+          "duration_ms": 182.40209799932927,
+          "input_tokens": 0,
+          "output_tokens": 0
+        }
+      }
+    ]
+  },
+  "restored": true
+}

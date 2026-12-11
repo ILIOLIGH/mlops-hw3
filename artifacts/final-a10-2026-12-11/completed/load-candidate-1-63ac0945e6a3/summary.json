@@ -1,0 +1,33 @@
+{
+  "health": {
+    "ok": true,
+    "postgres_pgvector": true,
+    "corpus_indexed": true,
+    "index_revision": "ca25c019405abd10",
+    "domain": true,
+    "llm": true,
+    "model_backend": "ollama",
+    "model_server_version": "0.40.19",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "config": "candidate",
+    "code_revision": "0c79119f6c3844f3",
+    "config_revision": "ea40ceacf0792bd9"
+  },
+  "config": "candidate",
+  "concurrency": 1,
+  "requests": 30,
+  "successful": 30,
+  "errors": 0,
+  "429": 0,
+  "success_rate": 1.0,
+  "wall_seconds": 6.216975829000148,
+  "requests_per_second": 4.825497287613676,
+  "ttft_ms": {
+    "p50": 192.02,
+    "p95": 213.871
+  },
+  "total_ms": {
+    "p50": 207.415,
+    "p95": 228.666
+  }
+}

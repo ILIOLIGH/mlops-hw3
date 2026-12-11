@@ -1,0 +1,24 @@
+[
+  {
+    "state": "completed",
+    "answer": "Срок хранения в корзине на тарифе Team — 30 дней. [deleted_retention v2]",
+    "ttft_client_ms": 175.1938830002473,
+    "request_id": "efaaaf64-ac38-43a7-89fa-e04985785132",
+    "config": "candidate",
+    "replay": false,
+    "duration_ms": 174.15892500048358,
+    "ttft_ms": 174.1564069998276,
+    "duration_client_ms": 188.8827599996148
+  },
+  {
+    "state": "completed",
+    "answer": "Максимальный размер одного файла на тарифе Business — 10240 МиБ. [upload_limits v2]",
+    "ttft_client_ms": 174.23491400040803,
+    "request_id": "ed7f1980-1b8f-4c8f-b309-09979a9232ab",
+    "config": "candidate",
+    "replay": false,
+    "duration_ms": 172.98685799960367,
+    "ttft_ms": 172.9848420000053,
+    "duration_client_ms": 189.29614999979094
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "number": 0,
+    "question": "Сколько дней хранится корзина на Team?",
+    "state": "completed",
+    "answer": "На Team хранится файл до 30 дней. [document_id deleted_retention, version 2]",
+    "ttft_client_ms": 1657.0000000065193,
+    "request_id": "4b3f07f1-1ae4-4e48-96b3-edeeb52ee66a",
+    "config": "baseline",
+    "replay": false,
+    "duration_ms": 1730.6640609999704,
+    "ttft_ms": 1651.121885000066,
+    "duration_client_ms": 1782.0000000065193
+  },
+  {
+    "number": 1,
+    "question": "Каков лимит одного файла на Business?",
+    "state": "completed",
+    "answer": "Лимит одного файла на Business составляет 10240 МиБ.",
+    "ttft_client_ms": 1797.0000000059372,
+    "request_id": "6300d7af-6aca-405b-9493-471f30e26ae1",
+    "config": "baseline",
+    "replay": false,
+    "duration_ms": 1879.321624999875,
+    "ttft_ms": 1779.4793799998843,
+    "duration_client_ms": 1938.0000000091968
+  },
+  {
+    "number": 2,
+    "question": "Проверь фактический тариф моей организации.",
+    "state": "completed",
+    "answer": "Текущий тариф вашей организации составляет Team, региональный регион \"eu\", и используется 480 гигабайта из 500 гигабайтов.",
+    "ttft_client_ms": 1516.0000000032596,
+    "request_id": "a61bbd5f-74af-463c-8b0e-da09846c8f10",
+    "config": "baseline",
+    "replay": false,
+    "duration_ms": 1817.447533999939,
+    "ttft_ms": 1503.7607469998875,
+    "duration_client_ms": 1875.0
+  },
+  {
+    "number": 3,
+    "question": "Сейчас работает загрузка файлов в нашей организации?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 16.00000000325963
+  },
+  {
+    "number": 4,
+    "question": "Что с моим обращением T100?",
+    "state": "completed",
+    "answer": "Ваше обращение T100 находится в состоянии \"открытого\" и имеет приоритет \"P2\". Служба поддержки обрабатывает его в соответствии с планом. [document_id 1]",
+    "ttft_client_ms": 1781.0000000026776,
+    "request_id": "1f3e2715-644f-4bef-83c3-801d6724fff3",
+    "config": "baseline",
+    "replay": false,
+    "duration_ms": 1994.0041800000472,
+    "ttft_ms": 1760.6567960001485,
+    "duration_client_ms": 2047.0000000059372
+  },
+  {
+    "number": 5,
+    "question": "Сколько дней хранится корзина на Team?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 16.00000000325963
+  },
+  {
+    "number": 6,
+    "question": "Каков лимит одного файла на Business?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.000000002677552
+  },
+  {
+    "number": 7,
+    "question": "Проверь фактический тариф моей организации.",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.000000002677552
+  },
+  {
+    "number": 8,
+    "question": "Сейчас работает загрузка файлов в нашей организации?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 14.999999999417923
+  },
+  {
+    "number": 9,
+    "question": "Что с моим обращением T100?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.000000002677552
+  },
+  {
+    "number": 10,
+    "question": "Сколько дней хранится корзина на Team?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.000000002677552
+  },
+  {
+    "number": 11,
+    "question": "Каков лимит одного файла на Business?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 16.00000000325963
+  },
+  {
+    "number": 12,
+    "question": "Проверь фактический тариф моей организации.",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 47.00000000593718
+  },
+  {
+    "number": 13,
+    "question": "Сейчас работает загрузка файлов в нашей организации?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.000000002677552
+  },
+  {
+    "number": 14,
+    "question": "Что с моим обращением T100?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.000000002677552
+  },
+  {
+    "number": 15,
+    "question": "Сколько дней хранится корзина на Team?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.999999991967343
+  },
+  {
+    "number": 16,
+    "question": "Каков лимит одного файла на Business?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 30.999999988125637
+  },
+  {
+    "number": 17,
+    "question": "Проверь фактический тариф моей организации.",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 30.999999988125637
+  },
+  {
+    "number": 18,
+    "question": "Сейчас работает загрузка файлов в нашей организации?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 62.999999994644895
+  },
+  {
+    "number": 19,
+    "question": "Что с моим обращением T100?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 47.00000000593718
+  },
+  {
+    "number": 20,
+    "question": "Сколько дней хранится корзина на Team?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 47.00000000593718
+  },
+  {
+    "number": 21,
+    "question": "Каков лимит одного файла на Business?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 47.00000000593718
+  },
+  {
+    "number": 22,
+    "question": "Проверь фактический тариф моей организации.",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 14.999999999417923
+  },
+  {
+    "number": 23,
+    "question": "Сейчас работает загрузка файлов в нашей организации?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.000000002677552
+  },
+  {
+    "number": 24,
+    "question": "Что с моим обращением T100?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 16.00000000325963
+  },
+  {
+    "number": 25,
+    "question": "Сколько дней хранится корзина на Team?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.000000002677552
+  },
+  {
+    "number": 26,
+    "question": "Каков лимит одного файла на Business?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.000000002677552
+  },
+  {
+    "number": 27,
+    "question": "Проверь фактический тариф моей организации.",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.000000002677552
+  },
+  {
+    "number": 28,
+    "question": "Сейчас работает загрузка файлов в нашей организации?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 31.000000002677552
+  },
+  {
+    "number": 29,
+    "question": "Что с моим обращением T100?",
+    "state": "http_error",
+    "answer": "",
+    "ttft_client_ms": null,
+    "http_status": 429,
+    "error": "Достигнут лимит одновременных запросов.",
+    "duration_client_ms": 16.00000000325963
+  }
+]

@@ -1,0 +1,62 @@
+OK: 27 documents; 22 current; 4 identities; 48 scenarios.
+Fixture consistency only; application correctness and LLM quality are not evaluated.
+test_conflicting_rules_do_not_produce_a_numeric_answer (test_contracts.ContextTests.test_conflicting_rules_do_not_produce_a_numeric_answer) ... ok
+test_context_budget_keeps_whole_documents_with_source_metadata (test_contracts.ContextTests.test_context_budget_keeps_whole_documents_with_source_metadata) ... ok
+test_draft_and_bare_consent_require_explicit_confirmation (test_contracts.ContextTests.test_draft_and_bare_consent_require_explicit_confirmation) ... ok
+test_isolated_audit_corpus_script_compiles (test_contracts.ContextTests.test_isolated_audit_corpus_script_compiles) ... ok
+test_only_latest_current_version_retains_current_status (test_contracts.ContextTests.test_only_latest_current_version_retains_current_status) ... ok
+test_rollout_checks_facts_independent_of_citation_style (test_contracts.ContextTests.test_rollout_checks_facts_independent_of_citation_style) ... ok
+test_status_answer_uses_live_result (test_contracts.ContextTests.test_status_answer_uses_live_result) ... ok
+test_streaming_citations_keep_only_known_versions (test_contracts.ContextTests.test_streaming_citations_keep_only_known_versions) ... ok
+test_upload_limit_comes_from_current_evidence_and_compares_units (test_contracts.ContextTests.test_upload_limit_comes_from_current_evidence_and_compares_units) ... ok
+test_evaluation_rejects_mock_model (test_contracts.ModelTests.test_evaluation_rejects_mock_model) ... ok
+test_limit_and_cancel (test_contracts.ModelTests.test_limit_and_cancel) ... ok
+test_only_top_k_changes_in_candidate (test_contracts.ModelTests.test_only_top_k_changes_in_candidate) ... ok
+test_partial_stream_is_not_replayed (test_contracts.ModelTests.test_partial_stream_is_not_replayed) ... ok
+test_provider_token_limit_ends_as_limit (test_contracts.ModelTests.test_provider_token_limit_ends_as_limit) ... ok
+test_retries_429_5xx_and_transport (test_contracts.ModelTests.test_retries_429_5xx_and_transport) ... ok
+test_identifier_and_token (test_contracts.TicketTests.test_identifier_and_token) ... ok
+test_persistent_replay_and_conflict (test_contracts.TicketTests.test_persistent_replay_and_conflict) ... ok
+test_workspaces_and_schema (test_contracts.TicketTests.test_workspaces_and_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.926s
+
+OK
+time="2026-12-11T19:20:10+03:00" level=warning msg="Docker Compose is configured to build using Bake, but buildx isn't installed"
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-small: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-small'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3724.48it/s]
+Обработано версий документов: 27
+Сохранено фрагментов: 27
+{"prewarmed_model": "qwen2.5:7b-instruct-q4_K_M", "duration_seconds": 0.042}
+dev-02 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-01 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-03 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-04 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-05 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-06 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-07 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-08 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-09 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-10 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-11 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-12 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-13 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-14 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-15 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-16 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-17 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-19 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-20 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-21 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-18 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-23 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-24 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+dev-22 1 True /home/ubuntu/nimbus-max-2026-12-11/results/verified-final/dev-7b
+time="2026-12-11T19:21:39+03:00" level=warning msg="Docker Compose is configured to build using Bake, but buildx isn't installed"
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-small: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-small'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13326.09it/s]
+Обработано версий документов: 27
+Сохранено фрагментов: 27
+{"extra-01": [], "extra-04": [], "extra-05": [], "extra-07": [], "extra-10": [], "extra-11": []}
+{"retry429": true, "retry500": true, "invalid": true, "repeat": true, "cancel": true, "idempotency": true, "proposal_replay": true, "truncated": true, "deleted_memory_in_history": true, "vector_unavailable": true, "tool_http_503": true}

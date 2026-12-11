@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "generator_host": "cloud Ubuntu",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "gpu_driver": "615.71.09",
+  "total_vram_mib": 10240,
+  "observed_vram_mib": 1579,
+  "vcpu": 8,
+  "ram_mib": 15980,
+  "ollama_version": "0.40.19",
+  "ollama_num_parallel": 2,
+  "ollama_max_queue": 16,
+  "model": "qwen2.5:1.5b",
+  "model_digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "quantization": "Q4_K_M",
+  "model_size_vram_bytes": 1358671380,
+  "model_size_resident_bytes": 1358671380,
+  "application_location": "local Docker Desktop",
+  "model_transport": "SSH tunnel",
+  "docker_engine_version": "28.5.1",
+  "unit_tests_passed": 13
+}

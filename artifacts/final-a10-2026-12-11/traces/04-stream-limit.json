@@ -1,0 +1,187 @@
+{
+  "ok": true,
+  "response": {
+    "state": "limit",
+    "answer": "[deleted_retention v2] Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+    "ttft_client_ms": 168.85707300025388,
+    "request_id": "76281e40-70b7-4ca3-9589-d86fa94c45de",
+    "config": "baseline",
+    "replay": false,
+    "error": "Достигнут лимит токенов ответа.",
+    "partial": true,
+    "duration_ms": 178.83081599939032,
+    "ttft_ms": 167.72950899940042,
+    "duration_client_ms": 192.65402700057166
+  },
+  "trace": [
+    {
+      "seq": 453,
+      "at": "2026-12-11 16:23:03.274063+00:00",
+      "event": "request",
+      "details": {
+        "config": "baseline",
+        "code_revision": "0c79119f6c3844f3",
+        "tool_revision": "2026-12-11.1",
+        "config_revision": "6ffb456e38395dd0",
+        "prompt_revision": "5c3eeef1b8cb68ba"
+      }
+    },
+    {
+      "seq": 454,
+      "at": "2026-12-11 16:23:03.336311+00:00",
+      "event": "search",
+      "details": {
+        "filters": {
+          "role": "user",
+          "status": "current",
+          "tenant_scoped": true
+        },
+        "retrieved": [
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 2,
+            "chunk_id": 0,
+            "similarity": 0.8787884712219238,
+            "document_id": "deleted_retention",
+            "matches_reference": false
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 2,
+            "chunk_id": 0,
+            "similarity": 0.8287985920906067,
+            "document_id": "support_priority",
+            "matches_reference": false
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 1,
+            "chunk_id": 0,
+            "similarity": 0.8271667957305908,
+            "document_id": "export_data",
+            "matches_reference": false
+          }
+        ],
+        "duration_ms": 16.417142000136664,
+        "index_revision": "ca25c019405abd10"
+      }
+    },
+    {
+      "seq": 455,
+      "at": "2026-12-11 16:23:03.379912+00:00",
+      "event": "memory_history",
+      "details": {
+        "memory": [],
+        "history_messages": 0
+      }
+    },
+    {
+      "seq": 456,
+      "at": "2026-12-11 16:23:03.392190+00:00",
+      "event": "context",
+      "details": {
+        "documents": [
+          {
+            "scope": "public",
+            "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "content": "P1 — подтверждённая API полная недоступность сервиса, P2 — ошибка или деградация при сохранении частичной работы, P3 — консультация. Целевое время первого ответа: P1 — 1 час, P2 — 8 рабочих часов, P3 — 2 рабочих дня. Это цели поддержки, а не обещание решения проблемы к указанному сроку. Поля обращения: service_id, subject, description, priority.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "support_priority"
+          },
+          {
+            "scope": "public",
+            "content": "Администратор заказывает экспорт через личный кабинет. Файлы выдаются ZIP-архивом, метаданные — в JSON. Ссылка на готовый экспорт действует 48 часов. Агент объясняет порядок и не запускает экспорт.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "export_data"
+          }
+        ],
+        "memory_count": 0,
+        "history_count": 0
+      }
+    },
+    {
+      "seq": 457,
+      "at": "2026-12-11 16:23:03.414653+00:00",
+      "event": "final_context",
+      "details": {
+        "documents": [
+          {
+            "scope": "public",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "support_priority"
+          },
+          {
+            "scope": "public",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "export_data"
+          }
+        ],
+        "memory_count": 0,
+        "history_count": 0
+      }
+    },
+    {
+      "seq": 458,
+      "at": "2026-12-11 16:23:03.427325+00:00",
+      "event": "llm",
+      "details": {
+        "cost": null,
+        "model": "qwen2.5:1.5b",
+        "state": "limit",
+        "stream": true,
+        "attempt": 1,
+        "options": {
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_thread": 8,
+          "num_predict": 96,
+          "temperature": 0.0
+        },
+        "ttft_ms": 1.3134900000295602,
+        "cost_reason": "local_inference_electricity_not_measured",
+        "duration_ms": 1.5127870001379051,
+        "input_tokens": 80,
+        "output_tokens": 24,
+        "prompt_revision": "5c3eeef1b8cb68ba",
+        "provider_duration_ns": null
+      }
+    },
+    {
+      "seq": 459,
+      "at": "2026-12-11 16:23:03.438468+00:00",
+      "event": "finish",
+      "details": {
+        "cost": null,
+        "error": "Достигнут лимит токенов ответа.",
+        "state": "limit",
+        "retries": 0,
+        "ttft_ms": 167.72950899940042,
+        "llm_calls": 1,
+        "tool_calls": 0,
+        "cost_reason": "local_inference_electricity_not_measured",
+        "duration_ms": 178.83081599939032,
+        "input_tokens": 80,
+        "output_tokens": 24
+      }
+    }
+  ]
+}

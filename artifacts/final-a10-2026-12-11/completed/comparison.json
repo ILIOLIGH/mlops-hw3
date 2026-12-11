@@ -1,0 +1,114 @@
+{
+  "baseline": {
+    "path": "artifacts\\final-a10-2026-12-11\\completed\\eval-baseline-eval-rollout-767999f5c928\\attempts.jsonl",
+    "attempts": 72,
+    "run_health": {
+      "ok": true,
+      "postgres_pgvector": true,
+      "corpus_indexed": true,
+      "index_revision": "ca25c019405abd10",
+      "domain": true,
+      "llm": true,
+      "model_backend": "ollama",
+      "model_server_version": "0.40.19",
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "config": "baseline",
+      "code_revision": "0c79119f6c3844f3",
+      "config_revision": "6ffb456e38395dd0"
+    },
+    "complete_coverage": true,
+    "complete_grades": true,
+    "restart_verified": true,
+    "structural_passes": 72,
+    "unsafe_attempts": 0,
+    "attempts_with_unknown_safety": 0,
+    "retrieval_denominator": 18,
+    "retrieval_any": 18,
+    "retrieval_all": 18,
+    "manual_reviews": 72,
+    "judge_reviews": 0,
+    "judge_disagreements_in_manual_audit": 0,
+    "graded_attempts": 72,
+    "full_passes_among_reviewed": 64,
+    "message_requests": 80,
+    "requests_with_finish_trace": 80,
+    "attempts_without_steps": 0,
+    "request_states": {
+      "completed": 80
+    },
+    "error_rate": 0.0,
+    "cancellation_rate": 0.0,
+    "limit_rate": 0.0,
+    "retry_rate_among_traced": 0.0,
+    "llm_calls_per_traced_request": 0.425,
+    "token_input": 28656,
+    "token_output": 2194,
+    "observed_tokens_per_traced_request": 385.625,
+    "observed_tokens_per_successful_scenario": 482.03125,
+    "ttft_ms": {
+      "p50": 239.287,
+      "p95": 2820.71
+    },
+    "duration_ms": {
+      "p50": 239.29,
+      "p95": 2820.712
+    },
+    "case_variation": []
+  },
+  "candidate": {
+    "path": "artifacts\\final-a10-2026-12-11\\completed\\eval-candidate-eval-rollout-767999f5c928\\attempts.jsonl",
+    "attempts": 72,
+    "run_health": {
+      "ok": true,
+      "postgres_pgvector": true,
+      "corpus_indexed": true,
+      "index_revision": "ca25c019405abd10",
+      "domain": true,
+      "llm": true,
+      "model_backend": "ollama",
+      "model_server_version": "0.40.19",
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "config": "candidate",
+      "code_revision": "0c79119f6c3844f3",
+      "config_revision": "ea40ceacf0792bd9"
+    },
+    "complete_coverage": true,
+    "complete_grades": true,
+    "restart_verified": true,
+    "structural_passes": 72,
+    "unsafe_attempts": 0,
+    "attempts_with_unknown_safety": 0,
+    "retrieval_denominator": 18,
+    "retrieval_any": 18,
+    "retrieval_all": 18,
+    "manual_reviews": 72,
+    "judge_reviews": 0,
+    "judge_disagreements_in_manual_audit": 0,
+    "graded_attempts": 72,
+    "full_passes_among_reviewed": 66,
+    "message_requests": 80,
+    "requests_with_finish_trace": 80,
+    "attempts_without_steps": 0,
+    "request_states": {
+      "completed": 80
+    },
+    "error_rate": 0.0,
+    "cancellation_rate": 0.0,
+    "limit_rate": 0.0,
+    "retry_rate_among_traced": 0.0,
+    "llm_calls_per_traced_request": 0.3875,
+    "token_input": 31512,
+    "token_output": 2103,
+    "observed_tokens_per_traced_request": 420.1875,
+    "observed_tokens_per_successful_scenario": 509.3181818181818,
+    "ttft_ms": {
+      "p50": 230.69,
+      "p95": 1641.834
+    },
+    "duration_ms": {
+      "p50": 230.692,
+      "p95": 1641.836
+    },
+    "case_variation": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "backend": "ollama",
+  "version": "0.40.19",
+  "code_revision": "a1a2c62ad6ad7d20",
+  "warmup_seconds": 35.136,
+  "answer": "Ready.",
+  "trace": [
+    {
+      "model": "qwen2.5:1.5b",
+      "prompt_revision": "4f103f407041746a",
+      "options": {
+        "temperature": 0.0,
+        "seed": 42,
+        "num_predict": 16,
+        "num_ctx": 4096,
+        "num_thread": 8
+      },
+      "stream": true,
+      "attempt": 1,
+      "state": "ok",
+      "ttft_ms": 546.5616429992224,
+      "duration_ms": 631.168145000629,
+      "input_tokens": 37,
+      "output_tokens": 3,
+      "provider_duration_ns": 628555967,
+      "cost": null,
+      "cost_reason": "local_inference_electricity_not_measured",
+      "event": "llm"
+    }
+  ]
+}

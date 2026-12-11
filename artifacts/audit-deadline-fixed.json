@@ -1,0 +1,62 @@
+{
+  "deadline": {
+    "status": "BudgetExceeded",
+    "elapsed_ms": 250.6,
+    "deadline_ms": 250.0,
+    "chunks": 1,
+    "trace": [
+      {
+        "model": "qwen2.5:1.5b",
+        "prompt_revision": "4f103f407041746a",
+        "options": {
+          "temperature": 0.0,
+          "seed": 42,
+          "num_predict": 96,
+          "num_ctx": 4096,
+          "num_thread": 8
+        },
+        "stream": true,
+        "attempt": 1,
+        "state": "limit",
+        "ttft_ms": 123.66774499969324,
+        "duration_ms": 250.49657700037642,
+        "input_tokens": null,
+        "output_tokens": null,
+        "provider_duration_ns": null,
+        "cost": null,
+        "cost_reason": "local_inference_electricity_not_measured",
+        "event": "llm"
+      }
+    ]
+  },
+  "cancellation": {
+    "status": "Cancelled",
+    "elapsed_ms": 253.1,
+    "deadline_ms": 1000.0,
+    "chunks": 1,
+    "trace": [
+      {
+        "model": "qwen2.5:1.5b",
+        "prompt_revision": "4f103f407041746a",
+        "options": {
+          "temperature": 0.0,
+          "seed": 42,
+          "num_predict": 96,
+          "num_ctx": 4096,
+          "num_thread": 8
+        },
+        "stream": true,
+        "attempt": 1,
+        "state": "cancelled",
+        "ttft_ms": 123.08050600040588,
+        "duration_ms": 252.63214699953096,
+        "input_tokens": null,
+        "output_tokens": null,
+        "provider_duration_ns": null,
+        "cost": null,
+        "cost_reason": "local_inference_electricity_not_measured",
+        "event": "llm"
+      }
+    ]
+  }
+}

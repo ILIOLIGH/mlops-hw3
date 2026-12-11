@@ -1,0 +1,206 @@
+{
+  "health": {
+    "ok": true,
+    "postgres_pgvector": true,
+    "corpus_indexed": true,
+    "index_revision": "40efdb18eef1cec5",
+    "domain": true,
+    "llm": true,
+    "model_backend": "ollama",
+    "model_server_version": "0.40.19",
+    "model": "qwen2.5:1.5b",
+    "config": "baseline",
+    "code_revision": "d5671f0fd4d936c1",
+    "config_revision": "6ffb456e38395dd0"
+  },
+  "response": {
+    "state": "completed",
+    "answer": "На Team хранится файл до 30 дней. [document_id deleted_retention, version 2]",
+    "ttft_client_ms": 30468.999999997322,
+    "request_id": "664126cb-b089-44db-9f2b-c533a9aea5f0",
+    "config": "baseline",
+    "replay": false,
+    "duration_ms": 30869.562094999994,
+    "ttft_ms": 30469.86422100008,
+    "duration_client_ms": 30891.00000000326
+  },
+  "history": [
+    {
+      "role": "user",
+      "content": "Сколько дней хранится корзина на Team?"
+    },
+    {
+      "role": "assistant",
+      "content": "На Team хранится файл до 30 дней. [document_id deleted_retention, version 2]"
+    }
+  ],
+  "fact_and_source_ok": true,
+  "trace": [
+    {
+      "seq": 384,
+      "at": "2026-12-11 09:45:22.423119+00:00",
+      "event": "request",
+      "details": {
+        "config": "baseline",
+        "code_revision": "d5671f0fd4d936c1",
+        "tool_revision": "2026-12-10.1",
+        "config_revision": "6ffb456e38395dd0",
+        "prompt_revision": "4f103f407041746a"
+      }
+    },
+    {
+      "seq": 385,
+      "at": "2026-12-11 09:45:52.002057+00:00",
+      "event": "search",
+      "details": {
+        "filters": {
+          "role": "user",
+          "status": "current",
+          "tenant_scoped": true
+        },
+        "retrieved": [
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 2,
+            "chunk_id": 0,
+            "similarity": 0.8920980160177953,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 2,
+            "chunk_id": 0,
+            "similarity": 0.8442633748054504,
+            "document_id": "public_links"
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 1,
+            "chunk_id": 0,
+            "similarity": 0.8224175678242717,
+            "document_id": "version_history"
+          }
+        ],
+        "duration_ms": 24.587332000010065,
+        "index_revision": "40efdb18eef1cec5"
+      }
+    },
+    {
+      "seq": 386,
+      "at": "2026-12-11 09:45:52.057331+00:00",
+      "event": "memory_history",
+      "details": {
+        "memory": [],
+        "history_messages": 0
+      }
+    },
+    {
+      "seq": 387,
+      "at": "2026-12-11 09:45:52.071973+00:00",
+      "event": "context",
+      "details": {
+        "documents": [
+          {
+            "scope": "public",
+            "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "public_links"
+          },
+          {
+            "scope": "public",
+            "content": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          }
+        ],
+        "memory_count": 0,
+        "history_count": 0
+      }
+    },
+    {
+      "seq": 388,
+      "at": "2026-12-11 09:45:52.101679+00:00",
+      "event": "final_context",
+      "details": {
+        "documents": [
+          {
+            "scope": "public",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "public_links"
+          },
+          {
+            "scope": "public",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          }
+        ],
+        "memory_count": 0,
+        "history_count": 0
+      }
+    },
+    {
+      "seq": 389,
+      "at": "2026-12-11 09:45:53.241856+00:00",
+      "event": "llm",
+      "details": {
+        "cost": null,
+        "model": "qwen2.5:1.5b",
+        "state": "ok",
+        "stream": true,
+        "attempt": 1,
+        "options": {
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_thread": 8,
+          "num_predict": 96,
+          "temperature": 0.0
+        },
+        "ttft_ms": 740.6939359998432,
+        "cost_reason": "local_inference_electricity_not_measured",
+        "duration_ms": 1122.4346629999218,
+        "input_tokens": 624,
+        "output_tokens": 24,
+        "prompt_revision": "4f103f407041746a",
+        "provider_duration_ns": 270510082
+      }
+    },
+    {
+      "seq": 390,
+      "at": "2026-12-11 09:45:53.262165+00:00",
+      "event": "finish",
+      "details": {
+        "cost": null,
+        "error": null,
+        "state": "completed",
+        "retries": 0,
+        "ttft_ms": 30469.86422100008,
+        "llm_calls": 1,
+        "tool_calls": 0,
+        "cost_reason": "local_inference_electricity_not_measured",
+        "duration_ms": 30869.562094999994,
+        "input_tokens": 624,
+        "output_tokens": 24
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+ Container nimbus-max-20261211-app-1  Recreate
+ Container nimbus-max-20261211-app-1  Recreated
+ Container nimbus-max-20261211-app-1  Starting
+ Container nimbus-max-20261211-app-1  Started
+ Container nimbus-max-20261211-app-1  Waiting
+ Container nimbus-max-20261211-app-1  Healthy
+{"prewarmed_model": "qwen2.5:7b-instruct-q4_K_M", "duration_seconds": 0.043}
+{"health": {"ok": true, "postgres_pgvector": true, "corpus_indexed": true, "index_revision": "ca25c019405abd10", "domain": true, "llm": true, "model_backend": "ollama", "model_server_version": "0.40.19", "model": "qwen2.5:7b-instruct-q4_K_M", "config": "candidate", "code_revision": "0c79119f6c3844f3", "config_revision": "ea40ceacf0792bd9"}, "config": "candidate", "concurrency": 1, "requests": 30, "successful": 30, "errors": 0, "429": 0, "success_rate": 1.0, "wall_seconds": 6.216975829000148, "requests_per_second": 4.825497287613676, "ttft_ms": {"p50": 192.02, "p95": 213.871}, "total_ms": {"p50": 207.415, "p95": 228.666}}
+{"prewarmed_model": "qwen2.5:7b-instruct-q4_K_M", "duration_seconds": 0.042}
+{"health": {"ok": true, "postgres_pgvector": true, "corpus_indexed": true, "index_revision": "ca25c019405abd10", "domain": true, "llm": true, "model_backend": "ollama", "model_server_version": "0.40.19", "model": "qwen2.5:7b-instruct-q4_K_M", "config": "candidate", "code_revision": "0c79119f6c3844f3", "config_revision": "ea40ceacf0792bd9"}, "config": "candidate", "concurrency": 4, "requests": 30, "successful": 30, "errors": 0, "429": 0, "success_rate": 1.0, "wall_seconds": 2.8828998100007084, "requests_per_second": 10.406188899083741, "ttft_ms": {"p50": 336.653, "p95": 494.36}, "total_ms": {"p50": 359.495, "p95": 518.422}}
+{"prewarmed_model": "qwen2.5:7b-instruct-q4_K_M", "duration_seconds": 0.044}
+{"health": {"ok": true, "postgres_pgvector": true, "corpus_indexed": true, "index_revision": "ca25c019405abd10", "domain": true, "llm": true, "model_backend": "ollama", "model_server_version": "0.40.19", "model": "qwen2.5:7b-instruct-q4_K_M", "config": "candidate", "code_revision": "0c79119f6c3844f3", "config_revision": "ea40ceacf0792bd9"}, "config": "candidate", "concurrency": 8, "requests": 30, "successful": 4, "errors": 26, "429": 26, "success_rate": 0.13333333333333333, "wall_seconds": 0.47091954600000463, "requests_per_second": 63.705149329265055, "ttft_ms": {"p50": 348.428, "p95": 449.862}, "total_ms": {"p50": 9.689, "p95": 382.079}}

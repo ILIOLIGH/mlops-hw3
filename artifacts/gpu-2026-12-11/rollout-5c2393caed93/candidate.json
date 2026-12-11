@@ -1,0 +1,239 @@
+{
+  "health": {
+    "ok": true,
+    "postgres_pgvector": true,
+    "corpus_indexed": true,
+    "index_revision": "40efdb18eef1cec5",
+    "domain": true,
+    "llm": true,
+    "model_backend": "ollama",
+    "model_server_version": "0.40.19",
+    "model": "qwen2.5:1.5b",
+    "config": "candidate",
+    "code_revision": "d5671f0fd4d936c1",
+    "config_revision": "ea40ceacf0792bd9"
+  },
+  "history_unchanged": true,
+  "fact_and_source_ok": true,
+  "response": {
+    "state": "completed",
+    "answer": "На Business хранится файл до 90 дней. [document_id deleted_retention, version 2]",
+    "ttft_client_ms": 31266.00000000326,
+    "request_id": "4fbd12c2-8d4d-4f92-822f-6a7d8498706b",
+    "config": "candidate",
+    "replay": false,
+    "duration_ms": 31450.634200999957,
+    "ttft_ms": 31266.837233999922,
+    "duration_client_ms": 31468.999999997322
+  },
+  "trace": [
+    {
+      "seq": 1057,
+      "at": "2026-12-11 09:48:08.863302+00:00",
+      "event": "request",
+      "details": {
+        "config": "candidate",
+        "code_revision": "d5671f0fd4d936c1",
+        "tool_revision": "2026-12-10.1",
+        "config_revision": "ea40ceacf0792bd9",
+        "prompt_revision": "4f103f407041746a"
+      }
+    },
+    {
+      "seq": 1058,
+      "at": "2026-12-11 09:48:39.615197+00:00",
+      "event": "search",
+      "details": {
+        "filters": {
+          "role": "user",
+          "status": "current",
+          "tenant_scoped": true
+        },
+        "retrieved": [
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 2,
+            "chunk_id": 0,
+            "similarity": 0.8677945294625128,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 2,
+            "chunk_id": 0,
+            "similarity": 0.8224111305230196,
+            "document_id": "api_limits"
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 2,
+            "chunk_id": 0,
+            "similarity": 0.8223271475835369,
+            "document_id": "public_links"
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 1,
+            "chunk_id": 0,
+            "similarity": 0.8126794323111257,
+            "document_id": "export_data"
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 1,
+            "chunk_id": 0,
+            "similarity": 0.8122810349129397,
+            "document_id": "version_history"
+          }
+        ],
+        "duration_ms": 32.39577400017879,
+        "index_revision": "40efdb18eef1cec5"
+      }
+    },
+    {
+      "seq": 1059,
+      "at": "2026-12-11 09:48:39.684801+00:00",
+      "event": "memory_history",
+      "details": {
+        "memory": [],
+        "history_messages": 2
+      }
+    },
+    {
+      "seq": 1060,
+      "at": "2026-12-11 09:48:39.703576+00:00",
+      "event": "context",
+      "details": {
+        "documents": [
+          {
+            "scope": "public",
+            "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "content": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "api_limits"
+          },
+          {
+            "scope": "public",
+            "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "public_links"
+          },
+          {
+            "scope": "public",
+            "content": "Администратор заказывает экспорт через личный кабинет. Файлы выдаются ZIP-архивом, метаданные — в JSON. Ссылка на готовый экспорт действует 48 часов. Агент объясняет порядок и не запускает экспорт.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "export_data"
+          },
+          {
+            "scope": "public",
+            "content": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          }
+        ],
+        "memory_count": 0,
+        "history_count": 2
+      }
+    },
+    {
+      "seq": 1061,
+      "at": "2026-12-11 09:48:39.749424+00:00",
+      "event": "final_context",
+      "details": {
+        "documents": [
+          {
+            "scope": "public",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "api_limits"
+          },
+          {
+            "scope": "public",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "public_links"
+          },
+          {
+            "scope": "public",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "export_data"
+          },
+          {
+            "scope": "public",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          }
+        ],
+        "memory_count": 0,
+        "history_count": 2
+      }
+    },
+    {
+      "seq": 1062,
+      "at": "2026-12-11 09:48:40.259606+00:00",
+      "event": "llm",
+      "details": {
+        "cost": null,
+        "model": "qwen2.5:1.5b",
+        "state": "ok",
+        "stream": true,
+        "attempt": 1,
+        "options": {
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_thread": 8,
+          "num_predict": 96,
+          "temperature": 0.0
+        },
+        "ttft_ms": 325.42495000006966,
+        "cost_reason": "local_inference_electricity_not_measured",
+        "duration_ms": 489.147143000082,
+        "input_tokens": 899,
+        "output_tokens": 24,
+        "prompt_revision": "4f103f407041746a",
+        "provider_duration_ns": 184925233
+      }
+    },
+    {
+      "seq": 1063,
+      "at": "2026-12-11 09:48:40.281868+00:00",
+      "event": "finish",
+      "details": {
+        "cost": null,
+        "error": null,
+        "state": "completed",
+        "retries": 0,
+        "ttft_ms": 31266.837233999922,
+        "llm_calls": 1,
+        "tool_calls": 0,
+        "cost_reason": "local_inference_electricity_not_measured",
+        "duration_ms": 31450.634200999957,
+        "input_tokens": 899,
+        "output_tokens": 24
+      }
+    }
+  ]
+}

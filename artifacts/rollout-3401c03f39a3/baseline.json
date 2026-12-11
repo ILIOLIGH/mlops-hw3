@@ -1,0 +1,201 @@
+{
+  "health": {
+    "ok": true,
+    "postgres_pgvector": true,
+    "corpus_indexed": true,
+    "domain": true,
+    "llm": true,
+    "model": "qwen3:4b",
+    "config": "baseline",
+    "code_revision": "06ce5f1c53147377",
+    "config_revision": "386a01322adca7a9"
+  },
+  "response": {
+    "state": "completed",
+    "answer": "Хорошо, мне нужно ответить на вопрос пользователя: \"Сколько дней хранится корзина на Team?\" \n\nСначала посмотрю на предоставленные справочные фрагменты. В контексте есть три документа. Первый документ с ID \"deleted_retention\" версии 2 говорит о хранении корзины. Там написано: \"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 3: 30 дней, Business — 90 дней.\" То есть для Team 30 дней. \n\nДругие документы, например, \"public_links\" и \"version_history\", не относятся к хранению корзины, поэтому их можно пропустить. \n\nПроверяю, нет ли противоречий. В первом документе четко указано, что Team хранит корзину 30 дней. В ответе нужно указать только это, кратко на",
+    "ttft_client_ms": 57098.98363499997,
+    "request_id": "a8045446-cf95-4174-ab95-531860ec48d1",
+    "config": "baseline",
+    "replay": false,
+    "duration_ms": 96764.09439499912,
+    "ttft_ms": 57088.855809999586,
+    "duration_client_ms": 96840.37482199892
+  },
+  "history": [
+    {
+      "role": "user",
+      "content": "Сколько дней хранится корзина на Team?"
+    },
+    {
+      "role": "assistant",
+      "content": "Хорошо, мне нужно ответить на вопрос пользователя: \"Сколько дней хранится корзина на Team?\" \n\nСначала посмотрю на предоставленные справочные фрагменты. В контексте есть три документа. Первый документ с ID \"deleted_retention\" версии 2 говорит о хранении корзины. Там написано: \"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 3: 30 дней, Business — 90 дней.\" То есть для Team 30 дней. \n\nДругие документы, например, \"public_links\" и \"version_history\", не относятся к хранению корзины, поэтому их можно пропустить. \n\nПроверяю, нет ли противоречий. В первом документе четко указано, что Team хранит корзину 30 дней. В ответе нужно указать только это, кратко на"
+    }
+  ],
+  "trace": [
+    {
+      "seq": 187,
+      "at": "2026-12-10 17:07:56.893441+00:00",
+      "event": "request",
+      "details": {
+        "config": "baseline",
+        "code_revision": "06ce5f1c53147377",
+        "tool_revision": "2026-12-10.1",
+        "config_revision": "386a01322adca7a9",
+        "prompt_revision": "fcc6a2a95562dd06"
+      }
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-10 17:08:20.793939+00:00",
+      "event": "search",
+      "details": {
+        "filters": {
+          "role": "user",
+          "status": "current",
+          "tenant_scoped": true
+        },
+        "retrieved": [
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 2,
+            "chunk_id": 0,
+            "similarity": 0.8920980160177953,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 2,
+            "chunk_id": 0,
+            "similarity": 0.8442633748054504,
+            "document_id": "public_links"
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 1,
+            "chunk_id": 0,
+            "similarity": 0.8224175678242717,
+            "document_id": "version_history"
+          }
+        ],
+        "duration_ms": 24.694748000911204,
+        "index_revision": "40efdb18eef1cec5"
+      }
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-10 17:08:20.853794+00:00",
+      "event": "memory_history",
+      "details": {
+        "memory": [],
+        "history_messages": 0
+      }
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-10 17:08:20.868570+00:00",
+      "event": "context",
+      "details": {
+        "documents": [
+          {
+            "scope": "public",
+            "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "public_links"
+          },
+          {
+            "scope": "public",
+            "content": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          }
+        ],
+        "memory_count": 0,
+        "history_count": 0
+      }
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-10 17:08:20.897957+00:00",
+      "event": "final_context",
+      "details": {
+        "documents": [
+          {
+            "scope": "public",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "public_links"
+          },
+          {
+            "scope": "public",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          }
+        ],
+        "memory_count": 0,
+        "history_count": 0
+      }
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-10 17:09:34.440082+00:00",
+      "event": "llm",
+      "details": {
+        "cost": null,
+        "model": "qwen3:4b",
+        "state": "ok",
+        "stream": true,
+        "attempt": 1,
+        "options": {
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 220,
+          "temperature": 0.0
+        },
+        "ttft_ms": 33205.30042199971,
+        "cost_reason": "local_inference_electricity_not_measured",
+        "duration_ms": 72838.00745899862,
+        "input_tokens": 550,
+        "output_tokens": 220,
+        "prompt_revision": "fcc6a2a95562dd06",
+        "provider_duration_ns": 72834411400
+      }
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-10 17:09:34.512021+00:00",
+      "event": "finish",
+      "details": {
+        "cost": null,
+        "error": null,
+        "state": "completed",
+        "retries": 0,
+        "ttft_ms": 57088.855809999586,
+        "llm_calls": 1,
+        "tool_calls": 0,
+        "cost_reason": "local_inference_electricity_not_measured",
+        "duration_ms": 96764.09439499912,
+        "input_tokens": 550,
+        "output_tokens": 220
+      }
+    }
+  ]
+}

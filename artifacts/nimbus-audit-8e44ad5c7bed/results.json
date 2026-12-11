@@ -1,0 +1,424 @@
+{
+  "project": "nimbus-audit-8e44ad5c7bed",
+  "source": "working_tree",
+  "cached_embeddings": true,
+  "initial_health": {
+    "ok": true,
+    "postgres_pgvector": true,
+    "corpus_indexed": false,
+    "index_revision": null,
+    "domain": true,
+    "llm": true,
+    "model_backend": "mock",
+    "model_server_version": "nimbus-mock",
+    "model": "qwen2.5:1.5b",
+    "config": "baseline",
+    "code_revision": "a1a2c62ad6ad7d20",
+    "config_revision": "6ffb456e38395dd0"
+  },
+  "initial_seed": [
+    "current|22",
+    "obsolete|5"
+  ],
+  "repeated_seed": [
+    "current|22",
+    "obsolete|5"
+  ],
+  "original_health": {
+    "ok": true,
+    "postgres_pgvector": true,
+    "corpus_indexed": true,
+    "index_revision": "ca25c019405abd10",
+    "domain": true,
+    "llm": true,
+    "model_backend": "mock",
+    "model_server_version": "nimbus-mock",
+    "model": "qwen2.5:1.5b",
+    "config": "baseline",
+    "code_revision": "a1a2c62ad6ad7d20",
+    "config_revision": "6ffb456e38395dd0"
+  },
+  "before_update": {
+    "response": {
+      "state": "completed",
+      "answer": "[deleted_retention v2] Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+      "ttft_client_ms": 23862.998574999438,
+      "request_id": "58da7357-c8db-45cf-8621-967a92fa6fb1",
+      "config": "baseline",
+      "replay": false,
+      "duration_ms": 23878.823703000307,
+      "ttft_ms": 23859.91929100055,
+      "duration_client_ms": 23921.07670599944
+    },
+    "trace": [
+      {
+        "seq": 1,
+        "at": "2026-12-10 18:08:54.185798+00:00",
+        "event": "request",
+        "details": {
+          "config": "baseline",
+          "code_revision": "a1a2c62ad6ad7d20",
+          "tool_revision": "2026-12-10.1",
+          "config_revision": "6ffb456e38395dd0",
+          "prompt_revision": "4f103f407041746a"
+        }
+      },
+      {
+        "seq": 2,
+        "at": "2026-12-10 18:09:18.046532+00:00",
+        "event": "search",
+        "details": {
+          "filters": {
+            "role": "user",
+            "status": "current",
+            "tenant_scoped": true
+          },
+          "retrieved": [
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.88770480302515,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.8479937496192754,
+              "document_id": "upload_limits"
+            },
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.8474554510441169,
+              "document_id": "public_links"
+            }
+          ],
+          "duration_ms": 29.48579000076279,
+          "index_revision": "ca25c019405abd10"
+        }
+      },
+      {
+        "seq": 3,
+        "at": "2026-12-10 18:09:18.114900+00:00",
+        "event": "memory_history",
+        "details": {
+          "memory": [],
+          "history_messages": 0
+        }
+      },
+      {
+        "seq": 4,
+        "at": "2026-12-10 18:09:18.132768+00:00",
+        "event": "context",
+        "details": {
+          "documents": [
+            {
+              "scope": "public",
+              "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "content": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "upload_limits"
+            },
+            {
+              "scope": "public",
+              "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "public_links"
+            }
+          ],
+          "memory_count": 0,
+          "history_count": 0
+        }
+      },
+      {
+        "seq": 5,
+        "at": "2026-12-10 18:09:18.167058+00:00",
+        "event": "final_context",
+        "details": {
+          "documents": [
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "upload_limits"
+            },
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "public_links"
+            }
+          ],
+          "memory_count": 0,
+          "history_count": 0
+        }
+      },
+      {
+        "seq": 6,
+        "at": "2026-12-10 18:09:18.189978+00:00",
+        "event": "llm",
+        "details": {
+          "cost": null,
+          "model": "qwen2.5:1.5b",
+          "state": "ok",
+          "stream": true,
+          "attempt": 1,
+          "options": {
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_thread": 8,
+            "num_predict": 96,
+            "temperature": 0.0
+          },
+          "ttft_ms": 3.8937950012041256,
+          "cost_reason": "local_inference_electricity_not_measured",
+          "duration_ms": 4.770841000208748,
+          "input_tokens": 80,
+          "output_tokens": 24,
+          "prompt_revision": "4f103f407041746a",
+          "provider_duration_ns": null
+        }
+      },
+      {
+        "seq": 7,
+        "at": "2026-12-10 18:09:18.229272+00:00",
+        "event": "finish",
+        "details": {
+          "cost": null,
+          "error": null,
+          "state": "completed",
+          "retries": 0,
+          "ttft_ms": 23859.91929100055,
+          "llm_calls": 1,
+          "tool_calls": 0,
+          "cost_reason": "local_inference_electricity_not_measured",
+          "duration_ms": 23878.823703000307,
+          "input_tokens": 80,
+          "output_tokens": 24
+        }
+      }
+    ]
+  },
+  "versions_after_update": [
+    "1|obsolete",
+    "2|obsolete",
+    "3|current"
+  ],
+  "updated_health": {
+    "ok": true,
+    "postgres_pgvector": true,
+    "corpus_indexed": true,
+    "index_revision": "7642a0483c46afe8",
+    "domain": true,
+    "llm": true,
+    "model_backend": "mock",
+    "model_server_version": "nimbus-mock",
+    "model": "qwen2.5:1.5b",
+    "config": "baseline",
+    "code_revision": "a1a2c62ad6ad7d20",
+    "config_revision": "6ffb456e38395dd0"
+  },
+  "after_update": {
+    "response": {
+      "state": "completed",
+      "answer": "[deleted_retention v3] Правило корзины NimbusDesk. Удалённые файлы на тарифе Team хранятся 35 дней.",
+      "ttft_client_ms": 285.0851560015144,
+      "request_id": "225a8f07-bbec-48cc-bd95-927c502f537d",
+      "config": "baseline",
+      "replay": false,
+      "duration_ms": 301.1318779990688,
+      "ttft_ms": 282.8296739990037,
+      "duration_client_ms": 341.47835800104076
+    },
+    "trace": [
+      {
+        "seq": 8,
+        "at": "2026-12-10 18:09:50.572721+00:00",
+        "event": "request",
+        "details": {
+          "config": "baseline",
+          "code_revision": "a1a2c62ad6ad7d20",
+          "tool_revision": "2026-12-10.1",
+          "config_revision": "6ffb456e38395dd0",
+          "prompt_revision": "4f103f407041746a"
+        }
+      },
+      {
+        "seq": 9,
+        "at": "2026-12-10 18:09:50.687068+00:00",
+        "event": "search",
+        "details": {
+          "filters": {
+            "role": "user",
+            "status": "current",
+            "tenant_scoped": true
+          },
+          "retrieved": [
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 3,
+              "chunk_id": 0,
+              "similarity": 0.9235932322033367,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.8479937496192754,
+              "document_id": "upload_limits"
+            },
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.8474554510441169,
+              "document_id": "public_links"
+            }
+          ],
+          "duration_ms": 33.289249000517884,
+          "index_revision": "7642a0483c46afe8"
+        }
+      },
+      {
+        "seq": 10,
+        "at": "2026-12-10 18:09:50.760118+00:00",
+        "event": "memory_history",
+        "details": {
+          "memory": [],
+          "history_messages": 0
+        }
+      },
+      {
+        "seq": 11,
+        "at": "2026-12-10 18:09:50.779237+00:00",
+        "event": "context",
+        "details": {
+          "documents": [
+            {
+              "scope": "public",
+              "content": "Правило корзины NimbusDesk. Удалённые файлы на тарифе Team хранятся 35 дней.",
+              "version": 3,
+              "chunk_id": 0,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "content": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "upload_limits"
+            },
+            {
+              "scope": "public",
+              "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "public_links"
+            }
+          ],
+          "memory_count": 0,
+          "history_count": 0
+        }
+      },
+      {
+        "seq": 12,
+        "at": "2026-12-10 18:09:50.812147+00:00",
+        "event": "final_context",
+        "details": {
+          "documents": [
+            {
+              "scope": "public",
+              "version": 3,
+              "chunk_id": 0,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "upload_limits"
+            },
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "public_links"
+            }
+          ],
+          "memory_count": 0,
+          "history_count": 0
+        }
+      },
+      {
+        "seq": 13,
+        "at": "2026-12-10 18:09:50.833659+00:00",
+        "event": "llm",
+        "details": {
+          "cost": null,
+          "model": "qwen2.5:1.5b",
+          "state": "ok",
+          "stream": true,
+          "attempt": 1,
+          "options": {
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_thread": 8,
+            "num_predict": 96,
+            "temperature": 0.0
+          },
+          "ttft_ms": 3.4995990008610534,
+          "cost_reason": "local_inference_electricity_not_measured",
+          "duration_ms": 4.323410001234151,
+          "input_tokens": 80,
+          "output_tokens": 24,
+          "prompt_revision": "4f103f407041746a",
+          "provider_duration_ns": null
+        }
+      },
+      {
+        "seq": 14,
+        "at": "2026-12-10 18:09:50.871622+00:00",
+        "event": "finish",
+        "details": {
+          "cost": null,
+          "error": null,
+          "state": "completed",
+          "retries": 0,
+          "ttft_ms": 282.8296739990037,
+          "llm_calls": 1,
+          "tool_calls": 0,
+          "cost_reason": "local_inference_electricity_not_measured",
+          "duration_ms": 301.1318779990688,
+          "input_tokens": 80,
+          "output_tokens": 24
+        }
+      }
+    ]
+  },
+  "passed": true,
+  "scratch_teardown": true
+}

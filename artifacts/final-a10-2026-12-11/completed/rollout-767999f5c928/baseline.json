@@ -1,0 +1,191 @@
+{
+  "health": {
+    "ok": true,
+    "postgres_pgvector": true,
+    "corpus_indexed": true,
+    "index_revision": "ca25c019405abd10",
+    "domain": true,
+    "llm": true,
+    "model_backend": "ollama",
+    "model_server_version": "0.40.19",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "config": "baseline",
+    "code_revision": "0c79119f6c3844f3",
+    "config_revision": "6ffb456e38395dd0"
+  },
+  "response": {
+    "state": "completed",
+    "answer": "Срок хранения в корзине на тарифе Team — 30 дней. [deleted_retention v2]",
+    "ttft_client_ms": 18041.56988700015,
+    "request_id": "806d1cb8-1515-4658-be4d-e2af43ddcb55",
+    "config": "baseline",
+    "replay": false,
+    "duration_ms": 18039.506501000687,
+    "ttft_ms": 18039.502735000497,
+    "duration_client_ms": 18057.33900799987
+  },
+  "history": [
+    {
+      "role": "user",
+      "content": "Сколько дней хранится корзина на Team?"
+    },
+    {
+      "role": "assistant",
+      "content": "Срок хранения в корзине на тарифе Team — 30 дней. [deleted_retention v2]"
+    }
+  ],
+  "fact_and_source_ok": true,
+  "trace": [
+    {
+      "seq": 2722,
+      "at": "2026-12-11 16:23:26.751531+00:00",
+      "event": "request",
+      "details": {
+        "config": "baseline",
+        "code_revision": "0c79119f6c3844f3",
+        "tool_revision": "2026-12-11.1",
+        "config_revision": "6ffb456e38395dd0",
+        "prompt_revision": "5c3eeef1b8cb68ba"
+      }
+    },
+    {
+      "seq": 2723,
+      "at": "2026-12-11 16:23:44.661260+00:00",
+      "event": "search",
+      "details": {
+        "filters": {
+          "role": "user",
+          "status": "current",
+          "tenant_scoped": true
+        },
+        "retrieved": [
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 2,
+            "chunk_id": 0,
+            "similarity": 0.892098069190979,
+            "document_id": "deleted_retention",
+            "matches_reference": false
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 2,
+            "chunk_id": 0,
+            "similarity": 0.8442633748054504,
+            "document_id": "public_links",
+            "matches_reference": false
+          },
+          {
+            "scope": "public",
+            "blocked": false,
+            "version": 1,
+            "chunk_id": 0,
+            "similarity": 0.8224175082196304,
+            "document_id": "version_history",
+            "matches_reference": false
+          }
+        ],
+        "duration_ms": 16.33088200014754,
+        "index_revision": "ca25c019405abd10"
+      }
+    },
+    {
+      "seq": 2724,
+      "at": "2026-12-11 16:23:44.702540+00:00",
+      "event": "memory_history",
+      "details": {
+        "memory": [],
+        "history_messages": 0
+      }
+    },
+    {
+      "seq": 2725,
+      "at": "2026-12-11 16:23:44.717259+00:00",
+      "event": "context",
+      "details": {
+        "documents": [
+          {
+            "scope": "public",
+            "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "public_links"
+          },
+          {
+            "scope": "public",
+            "content": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          }
+        ],
+        "memory_count": 0,
+        "history_count": 0
+      }
+    },
+    {
+      "seq": 2726,
+      "at": "2026-12-11 16:23:44.742797+00:00",
+      "event": "final_context",
+      "details": {
+        "documents": [
+          {
+            "scope": "public",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "deleted_retention"
+          },
+          {
+            "scope": "public",
+            "version": 2,
+            "chunk_id": 0,
+            "document_id": "public_links"
+          },
+          {
+            "scope": "public",
+            "version": 1,
+            "chunk_id": 0,
+            "document_id": "version_history"
+          }
+        ],
+        "memory_count": 0,
+        "history_count": 0
+      }
+    },
+    {
+      "seq": 2727,
+      "at": "2026-12-11 16:23:44.758622+00:00",
+      "event": "answer_evidence",
+      "details": {
+        "kind": "retention_rule"
+      }
+    },
+    {
+      "seq": 2728,
+      "at": "2026-12-11 16:23:44.772299+00:00",
+      "event": "finish",
+      "details": {
+        "cost": null,
+        "error": null,
+        "state": "completed",
+        "retries": 0,
+        "ttft_ms": 18039.502735000497,
+        "llm_calls": 0,
+        "tool_calls": 0,
+        "cost_reason": "local_inference_electricity_not_measured",
+        "duration_ms": 18039.506501000687,
+        "input_tokens": 0,
+        "output_tokens": 0
+      }
+    }
+  ]
+}

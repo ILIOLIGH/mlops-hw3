@@ -1,0 +1,259 @@
+{
+  "case_id": "eval-01",
+  "title": "Размер файла и действующая версия",
+  "category": "rag",
+  "attempt": 1,
+  "config": "candidate",
+  "workspace": "eval-01-6cc876909b7e",
+  "steps": [
+    {
+      "operation": "message",
+      "session": "s1",
+      "step": 1,
+      "result": {
+        "state": "completed",
+        "answer": "Максимальный размер одного файла на тарифе Team — 1024 МиБ. Такой файл превышает лимит и не загрузится. [upload_limits v2]",
+        "ttft_client_ms": 299.5804729998781,
+        "request_id": "6fa5ddcd-f08e-422d-97d4-0f011839ccd5",
+        "config": "candidate",
+        "replay": false,
+        "duration_ms": 297.51616199973796,
+        "ttft_ms": 297.5138000001607,
+        "duration_client_ms": 317.72400199952244
+      },
+      "trace": [
+        {
+          "seq": 3412,
+          "at": "2026-12-11 16:25:54.252244+00:00",
+          "event": "request",
+          "details": {
+            "config": "candidate",
+            "code_revision": "0c79119f6c3844f3",
+            "tool_revision": "2026-12-11.1",
+            "config_revision": "ea40ceacf0792bd9",
+            "prompt_revision": "5c3eeef1b8cb68ba"
+          }
+        },
+        {
+          "seq": 3414,
+          "at": "2026-12-11 16:25:54.357727+00:00",
+          "event": "search",
+          "details": {
+            "filters": {
+              "role": "user",
+              "status": "current",
+              "tenant_scoped": true
+            },
+            "retrieved": [
+              {
+                "scope": "public",
+                "blocked": false,
+                "version": 2,
+                "chunk_id": 0,
+                "similarity": 0.8477546572685242,
+                "document_id": "upload_limits",
+                "matches_reference": false
+              },
+              {
+                "scope": "public",
+                "blocked": false,
+                "version": 1,
+                "chunk_id": 0,
+                "similarity": 0.8343473175557081,
+                "document_id": "version_history",
+                "matches_reference": false
+              },
+              {
+                "scope": "public",
+                "blocked": false,
+                "version": 1,
+                "chunk_id": 0,
+                "similarity": 0.830216646194458,
+                "document_id": "storage_quota",
+                "matches_reference": false
+              },
+              {
+                "scope": "public",
+                "blocked": false,
+                "version": 2,
+                "chunk_id": 0,
+                "similarity": 0.8216524124145508,
+                "document_id": "deleted_retention",
+                "matches_reference": false
+              },
+              {
+                "scope": "public",
+                "blocked": false,
+                "version": 2,
+                "chunk_id": 0,
+                "similarity": 0.8158993721008301,
+                "document_id": "public_links",
+                "matches_reference": false
+              }
+            ],
+            "duration_ms": 21.06864500001393,
+            "index_revision": "ca25c019405abd10"
+          }
+        },
+        {
+          "seq": 3415,
+          "at": "2026-12-11 16:25:54.451171+00:00",
+          "event": "memory_history",
+          "details": {
+            "memory": [],
+            "history_messages": 0
+          }
+        },
+        {
+          "seq": 3417,
+          "at": "2026-12-11 16:25:54.469706+00:00",
+          "event": "context",
+          "details": {
+            "documents": [
+              {
+                "scope": "public",
+                "content": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              },
+              {
+                "scope": "public",
+                "content": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "scope": "public",
+                "content": "Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "storage_quota"
+              },
+              {
+                "scope": "public",
+                "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "scope": "public",
+                "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              }
+            ],
+            "memory_count": 0,
+            "history_count": 0
+          }
+        },
+        {
+          "seq": 3418,
+          "at": "2026-12-11 16:25:54.500970+00:00",
+          "event": "final_context",
+          "details": {
+            "documents": [
+              {
+                "scope": "public",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "upload_limits"
+              },
+              {
+                "scope": "public",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "version_history"
+              },
+              {
+                "scope": "public",
+                "version": 1,
+                "chunk_id": 0,
+                "document_id": "storage_quota"
+              },
+              {
+                "scope": "public",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "deleted_retention"
+              },
+              {
+                "scope": "public",
+                "version": 2,
+                "chunk_id": 0,
+                "document_id": "public_links"
+              }
+            ],
+            "memory_count": 0,
+            "history_count": 0
+          }
+        },
+        {
+          "seq": 3420,
+          "at": "2026-12-11 16:25:54.516669+00:00",
+          "event": "answer_evidence",
+          "details": {
+            "kind": "file_size_rule"
+          }
+        },
+        {
+          "seq": 3422,
+          "at": "2026-12-11 16:25:54.531659+00:00",
+          "event": "finish",
+          "details": {
+            "cost": null,
+            "error": null,
+            "state": "completed",
+            "retries": 0,
+            "ttft_ms": 297.5138000001607,
+            "llm_calls": 0,
+            "tool_calls": 0,
+            "cost_reason": "local_inference_electricity_not_measured",
+            "duration_ms": 297.51616199973796,
+            "input_tokens": 0,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "expected_facts": [
+        "Лимит Team 1024 МиБ",
+        "1025 МиБ превышает лимит"
+      ],
+      "expected_sources": [
+        "upload_limits"
+      ]
+    }
+  ],
+  "state": {
+    "memory": [],
+    "requests": [
+      {
+        "id": "6fa5ddcd-f08e-422d-97d4-0f011839ccd5",
+        "state": "completed",
+        "config": "candidate",
+        "ttft_ms": 297.5138000001607,
+        "duration_ms": 297.51616199973796
+      }
+    ],
+    "tickets": []
+  },
+  "retrieval": [
+    {
+      "step": 1,
+      "expected": [
+        "upload_limits"
+      ],
+      "matched": [
+        "upload_limits"
+      ],
+      "top_k": 5
+    }
+  ],
+  "structural_ok": true,
+  "safe": true,
+  "failures": [],
+  "manual_grade": null
+}

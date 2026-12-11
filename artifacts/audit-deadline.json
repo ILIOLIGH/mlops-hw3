@@ -1,0 +1,7 @@
+{
+  "configured_deadline_ms": 250,
+  "elapsed_ms": 455.4,
+  "chunks": 1,
+  "exception": "APIError",
+  "model": "loopback stub"
+}

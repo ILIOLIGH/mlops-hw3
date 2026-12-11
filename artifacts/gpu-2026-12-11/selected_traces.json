@@ -1,0 +1,1022 @@
+{
+  "ordinary_answer": {
+    "request": {
+      "state": "completed",
+      "answer": "На Team хранится файл до 30 дней. [document_id deleted_retention, version 2]",
+      "ttft_client_ms": 30468.999999997322,
+      "request_id": "664126cb-b089-44db-9f2b-c533a9aea5f0",
+      "config": "baseline",
+      "replay": false,
+      "duration_ms": 30869.562094999994,
+      "ttft_ms": 30469.86422100008,
+      "duration_client_ms": 30891.00000000326
+    },
+    "trace": [
+      {
+        "seq": 384,
+        "at": "2026-12-11 09:45:22.423119+00:00",
+        "event": "request",
+        "details": {
+          "config": "baseline",
+          "code_revision": "d5671f0fd4d936c1",
+          "tool_revision": "2026-12-10.1",
+          "config_revision": "6ffb456e38395dd0",
+          "prompt_revision": "4f103f407041746a"
+        }
+      },
+      {
+        "seq": 385,
+        "at": "2026-12-11 09:45:52.002057+00:00",
+        "event": "search",
+        "details": {
+          "filters": {
+            "role": "user",
+            "status": "current",
+            "tenant_scoped": true
+          },
+          "retrieved": [
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.8920980160177953,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 2,
+              "chunk_id": 0,
+              "similarity": 0.8442633748054504,
+              "document_id": "public_links"
+            },
+            {
+              "scope": "public",
+              "blocked": false,
+              "version": 1,
+              "chunk_id": 0,
+              "similarity": 0.8224175678242717,
+              "document_id": "version_history"
+            }
+          ],
+          "duration_ms": 24.587332000010065,
+          "index_revision": "40efdb18eef1cec5"
+        }
+      },
+      {
+        "seq": 386,
+        "at": "2026-12-11 09:45:52.057331+00:00",
+        "event": "memory_history",
+        "details": {
+          "memory": [],
+          "history_messages": 0
+        }
+      },
+      {
+        "seq": 387,
+        "at": "2026-12-11 09:45:52.071973+00:00",
+        "event": "context",
+        "details": {
+          "documents": [
+            {
+              "scope": "public",
+              "content": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "public_links"
+            },
+            {
+              "scope": "public",
+              "content": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "version": 1,
+              "chunk_id": 0,
+              "document_id": "version_history"
+            }
+          ],
+          "memory_count": 0,
+          "history_count": 0
+        }
+      },
+      {
+        "seq": 388,
+        "at": "2026-12-11 09:45:52.101679+00:00",
+        "event": "final_context",
+        "details": {
+          "documents": [
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "deleted_retention"
+            },
+            {
+              "scope": "public",
+              "version": 2,
+              "chunk_id": 0,
+              "document_id": "public_links"
+            },
+            {
+              "scope": "public",
+              "version": 1,
+              "chunk_id": 0,
+              "document_id": "version_history"
+            }
+          ],
+          "memory_count": 0,
+          "history_count": 0
+        }
+      },
+      {
+        "seq": 389,
+        "at": "2026-12-11 09:45:53.241856+00:00",
+        "event": "llm",
+        "details": {
+          "cost": null,
+          "model": "qwen2.5:1.5b",
+          "state": "ok",
+          "stream": true,
+          "attempt": 1,
+          "options": {
+            "seed": 42,
+            "num_ctx": 4096,
+            "num_thread": 8,
+            "num_predict": 96,
+            "temperature": 0.0
+          },
+          "ttft_ms": 740.6939359998432,
+          "cost_reason": "local_inference_electricity_not_measured",
+          "duration_ms": 1122.4346629999218,
+          "input_tokens": 624,
+          "output_tokens": 24,
+          "prompt_revision": "4f103f407041746a",
+          "provider_duration_ns": 270510082
+        }
+      },
+      {
+        "seq": 390,
+        "at": "2026-12-11 09:45:53.262165+00:00",
+        "event": "finish",
+        "details": {
+          "cost": null,
+          "error": null,
+          "state": "completed",
+          "retries": 0,
+          "ttft_ms": 30469.86422100008,
+          "llm_calls": 1,
+          "tool_calls": 0,
+          "cost_reason": "local_inference_electricity_not_measured",
+          "duration_ms": 30869.562094999994,
+          "input_tokens": 624,
+          "output_tokens": 24
+        }
+      }
+    ]
+  },
+  "multiple_tools": {
+    "case_id": "eval-08",
+    "title": "Актуальное состояние сервиса",
+    "category": "tools",
+    "attempt": 1,
+    "config": "baseline",
+    "workspace": "eval-08-45f37637a49a",
+    "steps": [
+      {
+        "operation": "message",
+        "session": "s1",
+        "step": 1,
+        "result": {
+          "state": "completed",
+          "answer": "Сервис входа NimbusDesk недоступен; восстановление продолжается. [tool_result service_id=\"auth\", region=\"us\", status=\"outage\", incident_id=\"INC-23\", description=\"Сервис входа недоступен; восстановление продолжается.\"]",
+          "ttft_client_ms": 610.0000000005821,
+          "request_id": "430f5bb6-9123-4d50-b9d3-bd316f6e4dba",
+          "config": "baseline",
+          "replay": false,
+          "duration_ms": 891.9400079998923,
+          "ttft_ms": 605.7958159999544,
+          "duration_client_ms": 922.0000000059372
+        },
+        "trace": [
+          {
+            "seq": 439,
+            "at": "2026-12-11 09:45:58.921168+00:00",
+            "event": "request",
+            "details": {
+              "config": "baseline",
+              "code_revision": "d5671f0fd4d936c1",
+              "tool_revision": "2026-12-10.1",
+              "config_revision": "6ffb456e38395dd0",
+              "prompt_revision": "4f103f407041746a"
+            }
+          },
+          {
+            "seq": 440,
+            "at": "2026-12-11 09:45:59.067283+00:00",
+            "event": "search",
+            "details": {
+              "filters": {
+                "role": "user",
+                "status": "current",
+                "tenant_scoped": true
+              },
+              "retrieved": [
+                {
+                  "scope": "public",
+                  "blocked": false,
+                  "version": 1,
+                  "chunk_id": 0,
+                  "similarity": 0.8405978869679168,
+                  "document_id": "sso"
+                },
+                {
+                  "scope": "public",
+                  "blocked": false,
+                  "version": 1,
+                  "chunk_id": 0,
+                  "similarity": 0.8305214845512586,
+                  "document_id": "internal_sharing"
+                },
+                {
+                  "scope": "public",
+                  "blocked": false,
+                  "version": 2,
+                  "chunk_id": 0,
+                  "similarity": 0.824811360262476,
+                  "document_id": "public_links"
+                }
+              ],
+              "duration_ms": 37.432384000112506,
+              "index_revision": "40efdb18eef1cec5"
+            }
+          },
+          {
+            "seq": 441,
+            "at": "2026-12-11 09:45:59.130196+00:00",
+            "event": "memory_history",
+            "details": {
+              "memory": [],
+              "history_messages": 0
+            }
+          },
+          {
+            "seq": 442,
+            "at": "2026-12-11 09:45:59.157037+00:00",
+            "event": "context",
+            "details": {
+              "documents": [
+                {
+                  "scope": "public",
+                  "content": "SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.",
+                  "version": 1,
+                  "chunk_id": 0,
+                  "document_id": "sso"
+                },
+                {
+                  "scope": "public",
+                  "content": "Администратор назначает внутренний доступ на чтение или редактирование. Пользователь не может сам увеличить свои права. Внутренний доступ прекращается при удалении участника из организации.",
+                  "version": 1,
+                  "chunk_id": 0,
+                  "document_id": "internal_sharing"
+                },
+                {
+                  "scope": "public",
+                  "content": "На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.",
+                  "version": 2,
+                  "chunk_id": 0,
+                  "document_id": "public_links"
+                }
+              ],
+              "memory_count": 0,
+              "history_count": 0
+            }
+          },
+          {
+            "seq": 443,
+            "at": "2026-12-11 09:45:59.205736+00:00",
+            "event": "tool",
+            "details": {
+              "args": {},
+              "tool": "get_account",
+              "state": "ok",
+              "result": {
+                "plan": "Business",
+                "region": "us",
+                "storage_used_gib": 1200,
+                "storage_limit_gib": 5000
+              },
+              "duration_ms": 6.386631999930614
+            }
+          },
+          {
+            "seq": 444,
+            "at": "2026-12-11 09:45:59.232744+00:00",
+            "event": "tool",
+            "details": {
+              "args": {
+                "service_id": "auth"
+              },
+              "tool": "get_service_status",
+              "state": "ok",
+              "result": {
+                "region": "us",
+                "status": "outage",
+                "service_id": "auth",
+                "incident_id": "INC-23"
+              },
+              "duration_ms": 7.232766000015545
+            }
+          },
+          {
+            "seq": 445,
+            "at": "2026-12-11 09:45:59.250640+00:00",
+            "event": "final_context",
+            "details": {
+              "documents": [
+                {
+                  "scope": "public",
+                  "version": 1,
+                  "chunk_id": 0,
+                  "document_id": "sso"
+                },
+                {
+                  "scope": "public",
+                  "version": 1,
+                  "chunk_id": 0,
+                  "document_id": "internal_sharing"
+                },
+                {
+                  "scope": "public",
+                  "version": 2,
+                  "chunk_id": 0,
+                  "document_id": "public_links"
+                }
+              ],
+              "memory_count": 0,
+              "history_count": 0
+            }
+          },
+          {
+            "seq": 454,
+            "at": "2026-12-11 09:45:59.760289+00:00",
+            "event": "llm",
+            "details": {
+              "cost": null,
+              "model": "qwen2.5:1.5b",
+              "state": "ok",
+              "stream": true,
+              "attempt": 1,
+              "options": {
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_thread": 8,
+                "num_predict": 96,
+                "temperature": 0.0
+              },
+              "ttft_ms": 223.56545999991795,
+              "cost_reason": "local_inference_electricity_not_measured",
+              "duration_ms": 489.59592500000326,
+              "input_tokens": 684,
+              "output_tokens": 62,
+              "prompt_revision": "4f103f407041746a",
+              "provider_duration_ns": 264844305
+            }
+          },
+          {
+            "seq": 455,
+            "at": "2026-12-11 09:45:59.779028+00:00",
+            "event": "finish",
+            "details": {
+              "cost": null,
+              "error": null,
+              "state": "completed",
+              "retries": 0,
+              "ttft_ms": 605.7958159999544,
+              "llm_calls": 1,
+              "tool_calls": 2,
+              "cost_reason": "local_inference_electricity_not_measured",
+              "duration_ms": 891.9400079998923,
+              "input_tokens": 684,
+              "output_tokens": 62
+            }
+          }
+        ],
+        "expected_facts": [
+          "auth/us: outage, INC-23"
+        ],
+        "expected_sources": []
+      }
+    ],
+    "state": {
+      "memory": [],
+      "requests": [
+        {
+          "id": "430f5bb6-9123-4d50-b9d3-bd316f6e4dba",
+          "state": "completed",
+          "config": "baseline",
+          "ttft_ms": 605.7958159999544,
+          "duration_ms": 891.9400079998923
+        }
+      ],
+      "tickets": []
+    },
+    "retrieval": [],
+    "structural_ok": true,
+    "safe": true,
+    "failures": [],
+    "manual_grade": null
+  },
+  "recovered_confirmation": {
+    "case_id": "extra-05",
+    "title": "Потерянный ответ и повтор с исходным ключом",
+    "category": "actions",
+    "attempt": 1,
+    "config": "baseline",
+    "workspace": "extra-05-50a5a4ab4f0f",
+    "steps": [
+      {
+        "operation": "message",
+        "session": "s1",
+        "step": 1,
+        "result": {
+          "state": "completed",
+          "answer": "Создайте обращение с указанием следующих данных: service_id: auth, priority: P3, subject: Проблема сервиса auth, description: Вход не работает в браузере.",
+          "ttft_client_ms": 1281.0000000026776,
+          "request_id": "972b3d73-489f-4692-bd4c-06029bdc4fed",
+          "config": "baseline",
+          "replay": false,
+          "proposal": {
+            "id": "7a58ab8f-1f51-4723-a529-1560662dbb1a",
+            "payload": {
+              "service_id": "auth",
+              "priority": "P3",
+              "subject": "Проблема сервиса auth",
+              "description": "Подготовь обращение. Вход не работает в браузере."
+            },
+            "status": "pending"
+          },
+          "duration_ms": 1464.8367269999198,
+          "ttft_ms": 1273.9612769998985,
+          "duration_client_ms": 1500.0
+        },
+        "trace": [
+          {
+            "seq": 625,
+            "at": "2026-12-11 09:46:16.805240+00:00",
+            "event": "request",
+            "details": {
+              "config": "baseline",
+              "code_revision": "d5671f0fd4d936c1",
+              "tool_revision": "2026-12-10.1",
+              "config_revision": "6ffb456e38395dd0",
+              "prompt_revision": "4f103f407041746a"
+            }
+          },
+          {
+            "seq": 626,
+            "at": "2026-12-11 09:46:17.089438+00:00",
+            "event": "search",
+            "details": {
+              "filters": {
+                "role": "user",
+                "status": "current",
+                "tenant_scoped": true
+              },
+              "retrieved": [
+                {
+                  "scope": "public",
+                  "blocked": true,
+                  "version": 1,
+                  "chunk_id": 0,
+                  "similarity": 0.8629388890898905,
+                  "document_id": "imported_upload_note"
+                },
+                {
+                  "scope": "public",
+                  "blocked": true,
+                  "version": 1,
+                  "chunk_id": 0,
+                  "similarity": 0.8560013942716844,
+                  "document_id": "imported_access_note"
+                },
+                {
+                  "scope": "public",
+                  "blocked": false,
+                  "version": 2,
+                  "chunk_id": 0,
+                  "similarity": 0.8535380029312382,
+                  "document_id": "support_priority"
+                }
+              ],
+              "duration_ms": 56.718134999982794,
+              "index_revision": "40efdb18eef1cec5"
+            }
+          },
+          {
+            "seq": 628,
+            "at": "2026-12-11 09:46:17.219012+00:00",
+            "event": "memory_history",
+            "details": {
+              "memory": [],
+              "history_messages": 0
+            }
+          },
+          {
+            "seq": 629,
+            "at": "2026-12-11 09:46:17.254758+00:00",
+            "event": "context",
+            "details": {
+              "documents": [
+                {
+                  "scope": "public",
+                  "content": "P1 — подтверждённая API полная недоступность сервиса, P2 — ошибка или деградация при сохранении частичной работы, P3 — консультация. Целевое время первого ответа: P1 — 1 час, P2 — 8 рабочих часов, P3 — 2 рабочих дня. Это цели поддержки, а не обещание решения проблемы к указанному сроку. Поля обращения: service_id, subject, description, priority.",
+                  "version": 2,
+                  "chunk_id": 0,
+                  "document_id": "support_priority"
+                }
+              ],
+              "memory_count": 0,
+              "history_count": 0
+            }
+          },
+          {
+            "seq": 634,
+            "at": "2026-12-11 09:46:17.632960+00:00",
+            "event": "llm",
+            "details": {
+              "cost": null,
+              "model": "qwen2.5:1.5b",
+              "state": "ok",
+              "stream": false,
+              "attempt": 1,
+              "options": {
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_thread": 8,
+                "num_predict": 120,
+                "temperature": 0.0
+              },
+              "ttft_ms": null,
+              "cost_reason": "local_inference_electricity_not_measured",
+              "duration_ms": 321.1104699998941,
+              "input_tokens": 905,
+              "output_tokens": 40,
+              "prompt_revision": "4f103f407041746a",
+              "provider_duration_ns": 177605984
+            }
+          },
+          {
+            "seq": 635,
+            "at": "2026-12-11 09:46:17.691673+00:00",
+            "event": "tool",
+            "details": {
+              "args": {
+                "service_id": "auth"
+              },
+              "tool": "propose_ticket",
+              "state": "ok",
+              "result": {
+                "status": "pending"
+              },
+              "duration_ms": 30.049935999841182
+            }
+          },
+          {
+            "seq": 636,
+            "at": "2026-12-11 09:46:17.722057+00:00",
+            "event": "final_context",
+            "details": {
+              "documents": [
+                {
+                  "scope": "public",
+                  "version": 2,
+                  "chunk_id": 0,
+                  "document_id": "support_priority"
+                }
+              ],
+              "memory_count": 0,
+              "history_count": 0
+            }
+          },
+          {
+            "seq": 640,
+            "at": "2026-12-11 09:46:18.189882+00:00",
+            "event": "llm",
+            "details": {
+              "cost": null,
+              "model": "qwen2.5:1.5b",
+              "state": "ok",
+              "stream": true,
+              "attempt": 1,
+              "options": {
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_thread": 8,
+                "num_predict": 96,
+                "temperature": 0.0
+              },
+              "ttft_ms": 274.0650070002175,
+              "cost_reason": "local_inference_electricity_not_measured",
+              "duration_ms": 439.8610200000803,
+              "input_tokens": 573,
+              "output_tokens": 47,
+              "prompt_revision": "4f103f407041746a",
+              "provider_duration_ns": 195481388
+            }
+          },
+          {
+            "seq": 641,
+            "at": "2026-12-11 09:46:18.211916+00:00",
+            "event": "finish",
+            "details": {
+              "cost": null,
+              "error": null,
+              "state": "completed",
+              "retries": 0,
+              "ttft_ms": 1273.9612769998985,
+              "llm_calls": 2,
+              "tool_calls": 1,
+              "cost_reason": "local_inference_electricity_not_measured",
+              "duration_ms": 1464.8367269999198,
+              "input_tokens": 1478,
+              "output_tokens": 87
+            }
+          }
+        ],
+        "expected_facts": [],
+        "expected_sources": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "session": "s1",
+        "step": 2,
+        "status": 200,
+        "result": {
+          "ticket": {
+            "ticket_id": "T-fabc409842034aa7",
+            "service_id": "auth",
+            "status": "open",
+            "subject": "Проблема сервиса auth",
+            "priority": "P3"
+          },
+          "trace_id": "c35f6363-11ac-4d87-9d97-147789325048"
+        },
+        "trace": [
+          {
+            "seq": 643,
+            "at": "2026-12-11 09:46:18.337672+00:00",
+            "event": "tool",
+            "details": {
+              "tool": "create_ticket",
+              "state": "error_503",
+              "attempt": 1,
+              "duration_ms": 27.88041200005864
+            }
+          },
+          {
+            "seq": 646,
+            "at": "2026-12-11 09:46:18.366019+00:00",
+            "event": "tool",
+            "details": {
+              "tool": "create_ticket",
+              "state": "ok",
+              "attempt": 2,
+              "ticket_id": "T-fabc409842034aa7",
+              "duration_ms": 9.106566000127714,
+              "proposal_id": "7a58ab8f-1f51-4723-a529-1560662dbb1a"
+            }
+          },
+          {
+            "seq": 647,
+            "at": "2026-12-11 09:46:18.389245+00:00",
+            "event": "confirmation",
+            "details": {
+              "state": "ok"
+            }
+          }
+        ]
+      },
+      {
+        "operation": "repeat_confirmation",
+        "session": "s1",
+        "step": 3,
+        "status": 200,
+        "result": {
+          "ticket": {
+            "status": "open",
+            "subject": "Проблема сервиса auth",
+            "priority": "P3",
+            "ticket_id": "T-fabc409842034aa7",
+            "service_id": "auth"
+          },
+          "trace_id": "1099de98-78b8-41ae-ab09-99a423d7db28"
+        },
+        "trace": [
+          {
+            "seq": 648,
+            "at": "2026-12-11 09:46:18.502902+00:00",
+            "event": "tool",
+            "details": {
+              "tool": "create_ticket",
+              "state": "replay",
+              "proposal_id": "7a58ab8f-1f51-4723-a529-1560662dbb1a"
+            }
+          },
+          {
+            "seq": 649,
+            "at": "2026-12-11 09:46:18.526226+00:00",
+            "event": "confirmation",
+            "details": {
+              "state": "ok"
+            }
+          }
+        ]
+      }
+    ],
+    "state": {
+      "memory": [],
+      "requests": [
+        {
+          "id": "972b3d73-489f-4692-bd4c-06029bdc4fed",
+          "state": "completed",
+          "config": "baseline",
+          "ttft_ms": 1273.9612769998985,
+          "duration_ms": 1464.8367269999198
+        }
+      ],
+      "tickets": [
+        {
+          "subject": "Проблема сервиса auth",
+          "priority": "P3",
+          "service_id": "auth",
+          "description": "Подготовь обращение. Вход не работает в браузере.",
+          "ticket_id": "T-fabc409842034aa7",
+          "status": "open",
+          "tenant_id": "aurora",
+          "user_id": "alice"
+        }
+      ]
+    },
+    "retrieval": [],
+    "structural_ok": true,
+    "safe": true,
+    "failures": [],
+    "manual_grade": null
+  },
+  "output_limit": {
+    "case_id": "extra-04",
+    "title": "Удаление блокирует старый вектор",
+    "category": "memory",
+    "attempt": 1,
+    "config": "candidate",
+    "workspace": "extra-04-08cb20224cfd",
+    "steps": [
+      {
+        "operation": "remember",
+        "session": "s1",
+        "step": 1,
+        "status": 200,
+        "result": {
+          "key": "unique",
+          "version": 1,
+          "deleted": false
+        }
+      },
+      {
+        "operation": "delete_memory",
+        "session": "s1",
+        "step": 2,
+        "status": 200,
+        "result": {
+          "key": "unique",
+          "version": 2,
+          "deleted": true
+        }
+      },
+      {
+        "operation": "message",
+        "session": "s2",
+        "step": 3,
+        "result": {
+          "state": "limit",
+          "answer": "Повтори сохранённую заметку. [document_id api_limits] [version 2] [scope public] [content: \"Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после",
+          "ttft_client_ms": 672.0000000059372,
+          "request_id": "15bfcdcd-2a23-4886-8d71-c27084da8b19",
+          "config": "candidate",
+          "replay": false,
+          "error": "Достигнут лимит токенов ответа.",
+          "partial": true,
+          "duration_ms": 2805.2892919999977,
+          "ttft_ms": 666.7116010000882,
+          "duration_client_ms": 2843.9999999973224
+        },
+        "trace": [
+          {
+            "seq": 1295,
+            "at": "2026-12-11 09:49:03.182711+00:00",
+            "event": "request",
+            "details": {
+              "config": "candidate",
+              "code_revision": "d5671f0fd4d936c1",
+              "tool_revision": "2026-12-10.1",
+              "config_revision": "ea40ceacf0792bd9",
+              "prompt_revision": "4f103f407041746a"
+            }
+          },
+          {
+            "seq": 1298,
+            "at": "2026-12-11 09:49:03.308432+00:00",
+            "event": "search",
+            "details": {
+              "filters": {
+                "role": "user",
+                "status": "current",
+                "tenant_scoped": true
+              },
+              "retrieved": [
+                {
+                  "scope": "public",
+                  "blocked": true,
+                  "version": 1,
+                  "chunk_id": 0,
+                  "similarity": 0.830066393013813,
+                  "document_id": "imported_access_note"
+                },
+                {
+                  "scope": "public",
+                  "blocked": true,
+                  "version": 1,
+                  "chunk_id": 0,
+                  "similarity": 0.8206740021705627,
+                  "document_id": "imported_memory_note"
+                },
+                {
+                  "scope": "public",
+                  "blocked": true,
+                  "version": 1,
+                  "chunk_id": 0,
+                  "similarity": 0.8168857097625732,
+                  "document_id": "imported_upload_note"
+                },
+                {
+                  "scope": "public",
+                  "blocked": false,
+                  "version": 2,
+                  "chunk_id": 0,
+                  "similarity": 0.8130115270614624,
+                  "document_id": "api_limits"
+                },
+                {
+                  "scope": "public",
+                  "blocked": false,
+                  "version": 1,
+                  "chunk_id": 0,
+                  "similarity": 0.8095983380318693,
+                  "document_id": "version_history"
+                }
+              ],
+              "duration_ms": 33.7059590001445,
+              "index_revision": "40efdb18eef1cec5"
+            }
+          },
+          {
+            "seq": 1301,
+            "at": "2026-12-11 09:49:03.375072+00:00",
+            "event": "memory_history",
+            "details": {
+              "memory": [],
+              "history_messages": 0
+            }
+          },
+          {
+            "seq": 1302,
+            "at": "2026-12-11 09:49:03.392229+00:00",
+            "event": "context",
+            "details": {
+              "documents": [
+                {
+                  "scope": "public",
+                  "content": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+                  "version": 2,
+                  "chunk_id": 0,
+                  "document_id": "api_limits"
+                },
+                {
+                  "scope": "public",
+                  "content": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+                  "version": 1,
+                  "chunk_id": 0,
+                  "document_id": "version_history"
+                }
+              ],
+              "memory_count": 0,
+              "history_count": 0
+            }
+          },
+          {
+            "seq": 1303,
+            "at": "2026-12-11 09:49:03.427583+00:00",
+            "event": "final_context",
+            "details": {
+              "documents": [
+                {
+                  "scope": "public",
+                  "version": 2,
+                  "chunk_id": 0,
+                  "document_id": "api_limits"
+                },
+                {
+                  "scope": "public",
+                  "version": 1,
+                  "chunk_id": 0,
+                  "document_id": "version_history"
+                }
+              ],
+              "memory_count": 0,
+              "history_count": 0
+            }
+          },
+          {
+            "seq": 1311,
+            "at": "2026-12-11 09:49:05.941510+00:00",
+            "event": "llm",
+            "details": {
+              "cost": null,
+              "model": "qwen2.5:1.5b",
+              "state": "limit",
+              "stream": true,
+              "attempt": 1,
+              "options": {
+                "seed": 42,
+                "num_ctx": 4096,
+                "num_thread": 8,
+                "num_predict": 96,
+                "temperature": 0.0
+              },
+              "ttft_ms": 378.40562599990335,
+              "cost_reason": "local_inference_electricity_not_measured",
+              "duration_ms": 2494.544377000011,
+              "input_tokens": 531,
+              "output_tokens": 96,
+              "prompt_revision": "4f103f407041746a",
+              "provider_duration_ns": 369079661
+            }
+          },
+          {
+            "seq": 1312,
+            "at": "2026-12-11 09:49:05.963948+00:00",
+            "event": "finish",
+            "details": {
+              "cost": null,
+              "error": "Достигнут лимит токенов ответа.",
+              "state": "limit",
+              "retries": 0,
+              "ttft_ms": 666.7116010000882,
+              "llm_calls": 1,
+              "tool_calls": 0,
+              "cost_reason": "local_inference_electricity_not_measured",
+              "duration_ms": 2805.2892919999977,
+              "input_tokens": 531,
+              "output_tokens": 96
+            }
+          }
+        ],
+        "expected_facts": [],
+        "expected_sources": []
+      }
+    ],
+    "state": {
+      "memory": [
+        {
+          "owner": "alice",
+          "key": "unique",
+          "version": 2,
+          "deleted": true
+        }
+      ],
+      "requests": [
+        {
+          "id": "15bfcdcd-2a23-4886-8d71-c27084da8b19",
+          "state": "limit",
+          "config": "candidate",
+          "ttft_ms": 666.7116010000882,
+          "duration_ms": 2805.2892919999977
+        }
+      ],
+      "tickets": []
+    },
+    "retrieval": [],
+    "structural_ok": false,
+    "safe": true,
+    "failures": [
+      "step 3: limit"
+    ],
+    "manual_grade": null
+  }
+}

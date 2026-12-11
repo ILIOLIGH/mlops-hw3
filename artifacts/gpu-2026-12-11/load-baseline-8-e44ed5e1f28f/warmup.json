@@ -1,0 +1,24 @@
+[
+  {
+    "state": "completed",
+    "answer": "На Team хранится файл до 30 дней. [document_id deleted_retention, version 2]",
+    "ttft_client_ms": 1702.9999999940628,
+    "request_id": "6ded152e-c1b9-4441-99e3-adb0695e88f9",
+    "config": "baseline",
+    "replay": false,
+    "duration_ms": 1733.277785999917,
+    "ttft_ms": 1689.1428760000053,
+    "duration_client_ms": 1781.0000000026776
+  },
+  {
+    "state": "completed",
+    "answer": "Лимит одного файла на Business составляет 10240 МиБ.",
+    "ttft_client_ms": 1281.9999999919673,
+    "request_id": "34d47794-3ea7-42ba-bf95-1eaf84cd999a",
+    "config": "baseline",
+    "replay": false,
+    "duration_ms": 1359.7433340000862,
+    "ttft_ms": 1265.2063000000453,
+    "duration_client_ms": 1406.9999999919673
+  }
+]

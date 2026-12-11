@@ -1,0 +1,9 @@
+{
+  "decision": "hold",
+  "configuration": "baseline",
+  "reasons": [
+    "Полный успех candidate снизился более чем на 5 процентных пунктов.",
+    "Candidate вышел за предел p95 ttft_ms.",
+    "Candidate вышел за предел p95 duration_ms."
+  ]
+}

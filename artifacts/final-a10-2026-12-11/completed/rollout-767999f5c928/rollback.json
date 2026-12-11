@@ -1,0 +1,36 @@
+{
+  "health": {
+    "ok": true,
+    "postgres_pgvector": true,
+    "corpus_indexed": true,
+    "index_revision": "ca25c019405abd10",
+    "domain": true,
+    "llm": true,
+    "model_backend": "ollama",
+    "model_server_version": "0.40.19",
+    "model": "qwen2.5:7b-instruct-q4_K_M",
+    "config": "baseline",
+    "code_revision": "0c79119f6c3844f3",
+    "config_revision": "6ffb456e38395dd0"
+  },
+  "original_history_preserved": true,
+  "history": [
+    {
+      "role": "user",
+      "content": "Сколько дней хранится корзина на Team?"
+    },
+    {
+      "role": "assistant",
+      "content": "Срок хранения в корзине на тарифе Team — 30 дней. [deleted_retention v2]"
+    },
+    {
+      "role": "user",
+      "content": "Какой срок корзины на Business?"
+    },
+    {
+      "role": "assistant",
+      "content": "Срок хранения в корзине на тарифе Business — 90 дней. [deleted_retention v2]"
+    }
+  ],
+  "checked_at_epoch": 1797006464.8351376
+}
